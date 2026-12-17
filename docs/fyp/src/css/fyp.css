@@ -797,3 +797,7 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 @media print {
 	html.print-pdf .reveal .arj-title h1 { margin-top: 22px; }
 }
+
+/* Works on my machine, beside the list */
+.reveal .still-split { align-items: start; }
+.reveal .still-split figure.docker-meme img { height: 400px; }
