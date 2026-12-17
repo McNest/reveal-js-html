@@ -394,6 +394,7 @@
 
 .reveal #AboutAuthor .qual-msc { --icon: url("../img/icons/school.svg"); }
 .reveal #AboutAuthor .qual-bsc { --icon: url("../img/icons/certificate-outline.svg"); }
+.reveal #AboutAuthor .qual-trainer { --icon: url("../img/icons/certificate-outline.svg"); }
 
 .reveal #AboutAuthor ul.stack {
 	display: flex;
@@ -576,3 +577,6 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 }
 
 .reveal .arj-title .title-quote cite i { font-style: italic; }
+
+/* The certificate icon is black: draw it light on the dark About slide */
+.reveal #AboutAuthor :is(.qual-bsc, .qual-trainer)::before { filter: invert(1); }
