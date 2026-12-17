@@ -3,39 +3,124 @@
 
 <head>
 	<meta charset="utf-8" />
-	<meta name="author" content="Mark Crowe" />
-	<meta name="description" content="Final Year Projects: the habits nobody teaches you." />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 	<title>Final Year Projects</title>
+	<!-- About this page. tools/version.py keeps the version, ARJ version and modified date up to date -->
+	<meta name="author" content="Mark Crowe" />
+	<meta name="description" content="Final Year Projects: the habits nobody teaches you. A report skeleton, a backup plan, the tools to learn now and the top five pitfalls." />
+	<meta name="keywords" content="final year project, FYP, backup, git, report, reveal.js" />
+	<meta name="version" content="1.9.1" />
+	<meta name="generator" content="reveal.js 5.1.0 and ARJ 1.8.15, Apocalypse Reveal-js" />
+	<link rel="schema.dc-terms" href="http://purl.org/dc/terms/" />
+	<meta name="dc-terms.creator" content="Mark Crowe" />
+	<meta name="dc-terms.created" content="2026-10-22" />
+	<meta name="dc-terms.modified" content="2026-12-17T12:00:00+00:00" />
+	<meta name="dc-terms.rights" content="© 2026 Mark Crowe. Meme templates and the film clip belong to their owners." />
 	<link rel="icon" href="favicon.ico" />
+	<link rel="canonical" href="https://mcnest.github.io/reveal-js-html/docs/fyp/" />
+	<link rel="author" href="https://sdevtutors.github.io/mark-crowe/" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Final Year Projects" />
+	<meta property="og:description" content="The habits nobody teaches you: what to do in a final year project." />
+	<meta property="og:url" content="https://mcnest.github.io/reveal-js-html/docs/fyp/" />
+	<meta property="og:site_name" content="SDev Tutors" />
+	<meta property="article:author" content="https://sdevtutors.github.io/mark-crowe/" />
+	<meta property="article:published_time" content="2026-10-22" />
+	<meta property="article:modified_time" content="2026-12-17T12:00:00+00:00" />
+	<meta name="twitter:card" content="summary" />
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" integrity="sha256-GqjoTJyry/5NlbGYef5IucLF5tVFdMvmebwi7bn+ErY=" crossorigin="anonymous">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" integrity="sha256-nLxQgnl9k48O54Ayh5ChMa49e8XAnBdud5J8F08p5go=" crossorigin="anonymous">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apocalypse-reveal-js@1.8.15/arj/css/arj.css" integrity="sha256-f1qbo8ChatDuQzLpbo5emr6bruCNcjXypUVXrYmjfxE=" crossorigin="anonymous">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apocalypse-reveal-js@1.8.15/arj/css/deck-controls.css" integrity="sha256-3wAgAa+z4qA4JCAOwsp1vZq+PMK/C/jJApBvYEU6EtY=" crossorigin="anonymous">
+	<link rel="stylesheet" href="src/css/icons.css" />
+	<link rel="stylesheet" href="src/css/fyp.css" />
 </head>
+
+<!--
+	Final Year Projects: what to do, not what to know. Built to the same standard as the ASG2 (CA2) deck.
+	Citations work like Wikipedia footnotes (icons in src/css/fyp.css):
+	  link icon + n      a reference, placed on the text it supports. Hover for the entry,
+	                     click to jump to its line on References. Numbered alphabetically.
+	  picture icon n -   a figure label at the start of a caption. Click to jump to Media used.
+	The entries (data-n, data-m, data-cite) on the last slides are the one place to edit.
+	The version and date are written by tools/version.py --write fyp; the PDF by tools/build_pdf.py fyp.
+	The QR code (src/img/qr/fyp-deck-logo.svg) opens these slides online.
+-->
 
 <body>
 	<div class="reveal">
 		<div class="slides">
 
-			<section id="TitleSlide" class="title-slide">
-				<p class="kicker">Software Development</p>
+			<!-- 1. Title -->
+			<section id="TitleSlide" class="title-slide arj-title">
 				<h1>Final Year Projects</h1>
-				<h3>The habits nobody teaches you</h3>
-				<p class="byline">Mark Crowe - <a href="mailto:SDevTutor@outlook.ie?subject=Final Year Project">SDevTutor@outlook.ie</a></p>
-				<p class="built-with">
-					Built with
-					<a href="https://revealjs.com/" target="_blank" rel="noopener">reveal.js <img src="https://revealjs.com/images/logo/reveal-symbol.svg" alt="reveal.js logo" /></a>
-					<a class="ref" href="https://revealjs.com/" target="_blank" rel="noopener">🔗<sup>1</sup></a>
-				</p>
+				<div class="title-body no-link-icon">
+					<div class="title-text">
+						<h3>The habits nobody teaches you</h3>
+						<p class="kicker">Software Development</p>
+						<p class="byline"><a class="person ext" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener" data-tip="sdevtutors.github.io/mark-crowe"><img class="logo" src="src/img/logo/mc-logo.png" alt="" />Mark Crowe</a></p>
+						<p class="byline"><span class="calendar" aria-hidden="true">📅</span><time class="deck-date" datetime="2026-12-17T12:00:00+00:00">December 2026</time></p>
+						<p class="built-with">Built with <a class="ext" href="https://revealjs.com/"><span class="arj-icon arj-icon-revealjs"></span>Reveal.js</a> and <a class="ext" href="https://github.com/SDevTutors/apocalypse-reveal-js" title="ARJ, Apocalypse Reveal-js"><span class="arj-icon arj-icon-arj"></span>ARJ</a><span class="sep">–</span><a class="ext" href="https://github.com/mcnest/reveal-js-html" title="These slides' source, on GitHub"><span class="arj-icon arj-icon-github"></span>Source</a></p>
+					</div>
+					<figure class="deck-qr"><img src="src/img/qr/fyp-deck-logo.svg" alt="QR code: these slides online, mcnest.github.io/reveal-js-html/docs/fyp/" /></figure>
+				</div>
+				<footer class="slide-footer no-link-icon">
+					<p class="deck-pdf"><a class="ext" target="_blank" rel="noopener" href="src/pdf/fyp.pdf" download="final-year-projects-mark-crowe-2026.pdf" title="Download the slides as a PDF" aria-label="Download the slides as a PDF">Download as PDF</a></p>
+					<p class="footer-rights"><a class="ext" target="_blank" rel="noopener" href="https://sdevtutors.github.io/mark-crowe/" title="sdevtutors.github.io/mark-crowe">© 2026 Mark Crowe</a></p>
+					<p class="deck-version-line"><a class="version-link ext" target="_blank" rel="noopener" href="https://github.com/mcnest/reveal-js-html/commits/master">Version <span class="deck-version">1.9.1</span></a></p>
+					<p class="deck-short"><a class="ext" target="_blank" rel="noopener" href="https://tinyurl.com/yzud8y3k" target="_blank" rel="noopener" data-tip="tinyurl.com/yzud8y3k" data-tip-size="72"><span class="arj-icon icon-tinyurl"></span>tinyurl.com/<b>yzud8y3k</b></a></p>
+					<p class="deck-url"><a class="ext" target="_blank" rel="noopener" href="https://mcnest.github.io/reveal-js-html/docs/fyp/">mcnest.github.io/reveal-js-html/docs/fyp/</a></p>
+				</footer>
 				<aside class="notes">Introduce yourself. This deck is about what to do, not what to know.</aside>
+			</section>
+
+			<!-- About the author (a few seconds): not numbered, as in the other decks -->
+			<section id="AboutAuthor">
+				<!-- no-number -->
+				<h2>About the author</h2>
+				<div class="about-grid">
+					<div class="about-me">
+						<p class="author-name"><a class="ext" href="https://sdevtutors.github.io/mark-crowe/" title="sdevtutors.github.io/mark-crowe"><img class="inline-logo" src="src/img/logo/mc-logo-circle.png" alt="" />Mark Crowe</a></p>
+						<p class="author-role">Software Development / Tutor</p>
+						<h3 class="about-head">Qualifications</h3>
+						<ul class="quals">
+							<li class="qual-msc">MSc in Software Design with Cloud Computing (2027)</li>
+							<li class="qual-bsc">BSc in Computer Systems</li>
+						</ul>
+					</div>
+					<div class="about-stack">
+						<h3 class="about-head">Languages</h3>
+						<ul class="stack" aria-label="Programming languages">
+							<li><img class="stack-icon" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/cplusplus/cplusplus-original.svg" alt="" />C++</li>
+							<li><img class="stack-icon" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/csharp/csharp-original.svg" alt="" />C#</li>
+							<li><img class="stack-icon" src="src/img/icons/java.svg" alt="" />Java</li>
+							<li><img class="stack-icon" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="" />JavaScript</li>
+							<li><img class="stack-icon" src="src/img/icons/python.svg" alt="" />Python</li>
+							<li><img class="stack-icon" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/typescript/typescript-original.svg" alt="" />TypeScript</li>
+						</ul>
+					</div>
+				</div>
+				<aside class="notes">About 10 seconds. I tutor software development and I have seen the same project problems many times.</aside>
+			</section>
+
+			<!-- What you will take away (new): the skills and tools gained -->
+			<section id="Takeaways">
+				<h2>What you will take away</h2>
+				<ul>
+					<li><strong>A head start on the report:</strong> a <a href="#/ReportSkeleton">skeleton</a> to copy on day one</li>
+					<li><strong>A backup plan:</strong> know what you do <a href="#/BackupPlan">when something breaks</a></li>
+					<li><strong>The tools to learn now:</strong> <a href="#/Tools">a small investment</a> now, a large payoff later</li>
+					<li><strong>The top five pitfalls:</strong> the ones that make <a href="#/CommonDisasters">projects fail</a></li>
+				</ul>
+				<div class="case"><strong>By the end:</strong> you can start your project this week with a repository, a plan and a report outline</div>
+				<aside class="notes">Say the four outcomes. Each is a slide you can come back to. The same four are the to-do list at the end.</aside>
 			</section>
 
 			<section id="RevealJs">
 				<h2>These slides are a web page</h2>
 				<div class="split">
 					<ul>
-						<li>Made with <strong>reveal.js</strong> <a class="ref" href="https://revealjs.com/" target="_blank" rel="noopener">🔗<sup>1</sup></a>, an open source HTML presentation framework by Hakim El Hattab <a class="ref" href="https://github.com/hakimel/reveal.js" target="_blank" rel="noopener">🔗<sup>2</sup></a></li>
+						<li>Made with <strong>reveal.js</strong><a class="ref" href="#/References"><sup>2</sup></a>, an open source HTML presentation framework by Hakim El Hattab</li>
 						<li>Free, MIT licence</li>
 						<li>Topics go across, details go down</li>
 					</ul>
@@ -82,14 +167,14 @@
 						<span class="cap no">Waiting for a lecture on how to run your project</span>
 						<span class="cap yes">Starting the habits this week</span>
 					</div>
-					<p class="meme-credit">Drakeposting <a class="ref" href="https://knowyourmeme.com/memes/drakeposting" target="_blank" rel="noopener">🔗<sup>3</sup></a></p>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>1</sup></a> – Start the habits, don’t wait for the lecture</p>
 					<aside class="notes">Quick laugh, move on.</aside>
 				</section>
 			</section>
 
 			<section>
 				<section id="CommonDisasters">
-					<h2>Common disasters</h2>
+					<h2>The top five pitfalls</h2>
 					<ol>
 						<li>Work is lost or destroyed</li>
 						<li>Biting off more than you can chew</li>
@@ -97,52 +182,75 @@
 						<li>The report is neglected</li>
 						<li>Unknown unknowns</li>
 					</ol>
-					<aside class="notes">Every one of these has happened to a past student. The next five topics take them one at a time.</aside>
+					<p class="cite">The five that most often make a final year project fail. Each one has happened to a past student.</p>
+					<aside class="notes">Every one of these has happened to a past student. The next five topics take them one at a time. These are from experience of supervising and teaching projects, not a survey.</aside>
 				</section>
 
 				<section id="FirstQuestion">
-					<h2>You think you're the first?</h2>
-					<div class="figure">
-						<img src="src/img/meme/you-think-your-the-first.png" alt="You think you're the first?" />
-						<p>Every disaster on the last slide has happened before. Learn from it.</p>
-					</div>
-					<aside class="notes">Is this supposed to frighten me? You think you're the first? I'll find my way through this.</aside>
+					<h2>Why the literature review is important</h2>
+					<figure class="video">
+						<video controls data-autoplay playsinline preload="auto" poster="src/img/meme/you-think-your-the-first.png" src="src/video/you-think-your-the-first.mp4">
+							Your browser cannot play this video.
+						</video>
+					</figure>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>6</sup></a> – You think you’re the first? No, that’s why we do the literature review.</p>
+					<aside class="notes">The video plays by itself (about 15 seconds). Then say: you think you're the first? No. Somebody has met this problem before, and the literature review is how you find out what they learned, before you spend weeks repeating it.</aside>
 				</section>
 			</section>
 
-			<section id="SourceControl">
-				<h2>1. Work lost: source control and backup</h2>
-				<div class="split">
-					<ul>
-						<li>Push your work to
-							<a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> <a class="ref" href="https://github.com/" target="_blank" rel="noopener">🔗<sup>4</sup></a>,
-							<a href="https://gitlab.com/" target="_blank" rel="noopener">GitLab</a> <a class="ref" href="https://gitlab.com/" target="_blank" rel="noopener">🔗<sup>5</sup></a> or
-							<a href="https://dev.azure.com/" target="_blank" rel="noopener">Azure DevOps</a> <a class="ref" href="https://dev.azure.com/" target="_blank" rel="noopener">🔗<sup>6</sup></a>
-							every day
-						</li>
-						<li>Get the free GitHub Student Developer Pack <a class="ref" href="https://education.github.com/pack" target="_blank" rel="noopener">🔗<sup>7</sup></a></li>
-						<li>Back up the report too, not just the code</li>
-					</ul>
-					<div class="panel">
-						<h3>3-2-1 backup</h3>
-						<p>3 copies, 2 kinds of storage, 1 off site <a class="ref" href="https://www.backblaze.com/blog/the-3-2-1-backup-strategy/" target="_blank" rel="noopener">🔗<sup>8</sup></a></p>
+			<section>
+				<section id="SourceControl">
+					<h2>Work lost: source control and backup</h2>
+					<div class="split">
+						<ul>
+							<li>Push your work to
+								<a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a class="ref" href="#/References"><sup>3</sup></a>,
+								<a href="https://gitlab.com/" target="_blank" rel="noopener">GitLab</a><a class="ref" href="#/References"><sup>6</sup></a> or
+								<a href="https://dev.azure.com/" target="_blank" rel="noopener">Azure DevOps</a><a class="ref" href="#/References"><sup>9</sup></a>
+								every day
+							</li>
+							<li>Get the free GitHub Student Developer Pack<a class="ref" href="#/References"><sup>4</sup></a></li>
+							<li>Back up the report too, not just the code</li>
+						</ul>
+						<div class="panel">
+							<h3>3-2-1 backup</h3>
+							<p>3 copies, 2 kinds of storage, 1 off site<a class="ref" href="#/References"><sup>1</sup></a></p>
+						</div>
 					</div>
-				</div>
-				<aside class="notes">A laptop stolen in week 10 should cost you an afternoon, not the project.</aside>
+					<aside class="notes">A laptop stolen in week 10 should cost you an afternoon, not the project.</aside>
+				</section>
+
+				<section id="BackupPlan">
+					<h2>Your backup plan</h2>
+					<table>
+						<thead>
+							<tr><th>If this happens</th><th>Plan B</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>Laptop lost, stolen or dead</td><td>Clone the repository on another machine</td></tr>
+							<tr><td>A change broke the code</td><td>Go back to the last version that worked</td></tr>
+							<tr><td>The demo fails on the day</td><td>Play the backup video of the demo</td></tr>
+							<tr><td>The report file is damaged</td><td>Restore from Git or your cloud copy</td></tr>
+							<tr><td>Your supervisor is away</td><td>Send your log entry by email</td></tr>
+						</tbody>
+					</table>
+					<p class="cite">Write your own plan B for each row before week 4. Test one restore now.</p>
+					<aside class="notes">A plan you have never tested is a hope. Ask everyone to clone their own repository on a second machine this week.</aside>
+				</section>
 			</section>
 
 			<section>
 				<section id="Scope">
-					<h2>2. Too big: cut the scope</h2>
+					<h2>Too big: cut the scope</h2>
 					<div class="split">
 						<ul>
-							<li>Build a minimum viable product first <a class="ref" href="https://en.wikipedia.org/wiki/Minimum_viable_product" target="_blank" rel="noopener">🔗<sup>9</sup></a></li>
-							<li>Sort features with MoSCoW: must, should, could, won't <a class="ref" href="https://en.wikipedia.org/wiki/MoSCoW_method" target="_blank" rel="noopener">🔗<sup>10</sup></a></li>
+							<li>Build a minimum viable product first<a class="ref" href="#/References"><sup>15</sup></a></li>
+							<li>Sort features with MoSCoW: must, should, could, won't<a class="ref" href="#/References"><sup>16</sup></a></li>
 							<li>Only start a "should" when every "must" works</li>
 						</ul>
 						<div class="panel">
 							<h3>Hofstadter's law</h3>
-							<p>It always takes longer than you expect, even when you allow for this law <a class="ref" href="https://en.wikipedia.org/wiki/Hofstadter%27s_law" target="_blank" rel="noopener">🔗<sup>11</sup></a></p>
+							<p>It always takes longer than you expect, even when you allow for this law<a class="ref" href="#/References"><sup>14</sup></a></p>
 						</div>
 					</div>
 					<aside class="notes">Ask each student to name their one "must" feature out loud.</aside>
@@ -155,7 +263,7 @@
 						<div class="b3"><div class="pic"></div><div class="text">An app with AI, blockchain, AR and it's also a social network</div></div>
 						<div class="b4"><div class="pic"></div><div class="text">One feature that works, demoed on time</div></div>
 					</div>
-					<p class="meme-credit">Galaxy brain <a class="ref" href="https://knowyourmeme.com/memes/galaxy-brain" target="_blank" rel="noopener">🔗<sup>12</sup></a></p>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>2</sup></a> – One feature that works beats five that nearly do</p>
 					<aside class="notes">The last panel is the enlightened one. Examiners mark what works.</aside>
 				</section>
 
@@ -166,18 +274,18 @@
 						<span class="cap impact you">You, week 9</span>
 						<span class="cap impact planned">The stack you planned</span>
 					</div>
-					<p class="meme-credit">Distracted boyfriend <a class="ref" href="https://knowyourmeme.com/memes/distracted-boyfriend" target="_blank" rel="noopener">🔗<sup>13</sup></a></p>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>3</sup></a> – Put the shiny thing in “future work”</p>
 					<aside class="notes">Changing stack late costs weeks. Write the shiny thing into "future work" in the report instead.</aside>
 				</section>
 			</section>
 
 			<section>
 				<section id="StillRuns">
-					<h2>3. It stopped working: keep it running</h2>
+					<h2>It stopped working: keep it running</h2>
 					<ul>
 						<li>Change one thing at a time, then run it</li>
 						<li>Keep the last version that worked, and demo from that</li>
-						<li>Write the setup steps in a README <a class="ref" href="https://www.makeareadme.com/" target="_blank" rel="noopener">🔗<sup>14</sup></a></li>
+						<li>Write the setup steps in a README<a class="ref" href="#/References"><sup>7</sup></a></li>
 						<li>Try it on another machine before demo day</li>
 					</ul>
 					<aside class="notes">If the demo breaks on the day, you go back to the version that worked and carry on.</aside>
@@ -188,7 +296,7 @@
 						<div><span class="impact">It works on my machine</span><span class="emoji">🤷</span></div>
 						<div><span class="emoji">💻📦</span><span class="impact">Then we'll ship your machine</span></div>
 					</div>
-					<p class="meme-credit">Or use a dev container, so it works on every machine <a class="ref" href="https://code.visualstudio.com/docs/devcontainers/containers" target="_blank" rel="noopener">🔗<sup>15</sup></a></p>
+					<p class="meme-credit">Or use a dev container, so it works on every machine<a class="ref" href="#/References"><sup>10</sup></a></p>
 					<aside class="notes">Try your project on a lab machine or a friend's laptop before demo day.</aside>
 				</section>
 
@@ -202,7 +310,7 @@
 							<li>Pin your package versions</li>
 							<li>List every library in the report</li>
 							<li>Don't update anything the week before the demo</li>
-							<li class="cite">xkcd 2347, Randall Munroe <a class="ref" href="https://xkcd.com/2347/" target="_blank" rel="noopener">🔗<sup>16</sup></a>, CC BY-NC 2.5 <a class="ref" href="https://xkcd.com/license.html" target="_blank" rel="noopener">🔗<sup>17</sup></a></li>
+							<li class="cite"><a class="ref media" href="#/MediaUsed"><sup>5</sup></a> – xkcd 2347, Randall Munroe<a class="ref" href="#/References"><sup>11</sup></a></li>
 						</ul>
 					</div>
 					<aside class="notes">An update the week before the demo is how working code stops working.</aside>
@@ -211,11 +319,11 @@
 
 			<section>
 				<section id="Report">
-					<h2>4. The report: write it every week</h2>
+					<h2>The report: write it every week</h2>
 					<div class="split">
 						<ul>
-							<li>Keep a project log, in Markdown <a class="ref" href="https://www.markdownguide.org/" target="_blank" rel="noopener">🔗<sup>18</sup></a></li>
-							<li>Save every source to Zotero the day you read it <a class="ref" href="https://www.zotero.org/" target="_blank" rel="noopener">🔗<sup>19</sup></a></li>
+							<li>Keep a project log, in Markdown<a class="ref" href="#/References"><sup>8</sup></a></li>
+							<li>Save every source to Zotero the day you read it<a class="ref" href="#/References"><sup>19</sup></a></li>
 							<li>Take screenshots as you build. They are your evidence</li>
 						</ul>
 						<div class="panel">
@@ -226,22 +334,41 @@
 					<aside class="notes">The report is marked too. A great app with a rushed report loses marks.</aside>
 				</section>
 
+				<section id="ReportSkeleton">
+					<h2>A report skeleton to copy</h2>
+					<table>
+						<thead>
+							<tr><th>Section</th><th>Start it</th></tr>
+						</thead>
+						<tbody>
+							<tr><td>Introduction: problem, aim, objectives</td><td>Week 1, and revise it at the end</td></tr>
+							<tr><td>Background and literature review</td><td>Week 1, add to it every week</td></tr>
+							<tr><td>Requirements and design</td><td>Before you build</td></tr>
+							<tr><td>Implementation and testing</td><td>As you build, with screenshots</td></tr>
+							<tr><td>Evaluation, conclusion, future work</td><td>Draft early, finish last</td></tr>
+							<tr><td>References and appendices</td><td>Zotero and your log, from day one</td></tr>
+						</tbody>
+					</table>
+					<p class="cite">Use your college's report template if it has one. Put the empty skeleton in your repository this week.</p>
+					<aside class="notes">An empty heading is a reminder, and each week you fill a little. The abstract is written last, but the list of sections never changes. Always check the college's own template and marking scheme first.</aside>
+				</section>
+
 				<section id="ThisIsFine">
 					<div class="meme overlay fine" role="img" aria-label="This is fine meme. A dog sits in a burning room. Caption: week 12, report zero words.">
 						<img src="src/img/meme/this-is-fine.jpg" alt="" />
 						<span class="cap impact top">Week 12</span>
 						<span class="cap impact bottom">Report: 0 words</span>
 					</div>
-					<p class="meme-credit">"This is fine", KC Green <a class="ref" href="https://knowyourmeme.com/memes/this-is-fine" target="_blank" rel="noopener">🔗<sup>20</sup></a></p>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>4</sup></a> – It is not fine. Write a little every week</p>
 					<aside class="notes">It is not fine.</aside>
 				</section>
 			</section>
 
 			<section id="UnknownUnknowns">
-				<h2>5. Unknown unknowns</h2>
+				<h2>Unknown unknowns</h2>
 				<div class="split">
 					<ul>
-						<li>Things you don't know that you don't know <a class="ref" href="https://en.wikipedia.org/wiki/There_are_unknown_unknowns" target="_blank" rel="noopener">🔗<sup>21</sup></a></li>
+						<li>Things you don't know that you don't know<a class="ref" href="#/References"><sup>18</sup></a></li>
 						<li>Try the riskiest part first, in weeks 1 and 2</li>
 						<li>Keep a short risk list and update it weekly</li>
 						<li>Show your supervisor something running every week</li>
@@ -254,6 +381,25 @@
 				<aside class="notes">Ask: what is the one part of your project you have never done before? Do that first.</aside>
 			</section>
 
+			<section id="Tools">
+				<h2>Tools to learn now</h2>
+				<table>
+					<thead>
+						<tr><th>Learn now</th><th>Pays off later</th></tr>
+					</thead>
+					<tbody>
+						<tr><td>Git and GitHub<a class="ref" href="#/References"><sup>3</sup></a></td><td>No lost work, and every earlier version</td></tr>
+						<tr><td>Markdown<a class="ref" href="#/References"><sup>8</sup></a></td><td>Log and report text in plain files</td></tr>
+						<tr><td>Zotero<a class="ref" href="#/References"><sup>19</sup></a></td><td>References written for you</td></tr>
+						<tr><td>A project board<a class="ref" href="#/References"><sup>5</sup></a></td><td>Scope you can see and cut</td></tr>
+						<tr><td>OBS Studio<a class="ref" href="#/References"><sup>12</sup></a></td><td>A backup video of the demo</td></tr>
+						<tr><td>A README and a dev container<a class="ref" href="#/References"><sup>10</sup></a></td><td>It runs on another machine</td></tr>
+					</tbody>
+				</table>
+				<p class="cite">A small investment now, a large payoff later.</p>
+				<aside class="notes">None of these takes long to start. The payoff comes in the last weeks, when there is no time to learn them.</aside>
+			</section>
+
 			<section>
 				<section id="WeeklyRhythm">
 					<h2>A weekly rhythm</h2>
@@ -262,7 +408,7 @@
 							<tr><th>When</th><th>Do this</th></tr>
 						</thead>
 						<tbody>
-							<tr><td>Monday</td><td>Pick three tasks from your project board <a class="ref" href="https://docs.github.com/en/issues/planning-and-tracking-with-projects" target="_blank" rel="noopener">🔗<sup>22</sup></a></td></tr>
+							<tr><td>Monday</td><td>Pick three tasks from your project board<a class="ref" href="#/References"><sup>5</sup></a></td></tr>
 							<tr><td>Every day</td><td>Save, push, back up</td></tr>
 							<tr><td>Supervisor meeting</td><td>Bring a demo, take notes, put them in the log</td></tr>
 							<tr><td>Friday</td><td>Log entry, report text, note the last version that works</td></tr>
@@ -290,8 +436,8 @@
 				<section id="Presentation">
 					<h2>The presentation and demo</h2>
 					<ul>
-						<li>Slides: PowerPoint, or HTML with reveal.js like this deck <a class="ref" href="https://revealjs.com/" target="_blank" rel="noopener">🔗<sup>1</sup></a></li>
-						<li>Record a backup video of the demo, for example with OBS Studio <a class="ref" href="https://obsproject.com/" target="_blank" rel="noopener">🔗<sup>23</sup></a></li>
+						<li>Slides: PowerPoint, or HTML with reveal.js like this deck<a class="ref" href="#/References"><sup>2</sup></a></li>
+						<li>Record a backup video of the demo, for example with OBS Studio<a class="ref" href="#/References"><sup>12</sup></a></li>
 						<li>Demo from the last version that worked, not your latest change</li>
 						<li>Rehearse with a timer, twice</li>
 					</ul>
@@ -303,8 +449,8 @@
 					<ul>
 						<li>Your peers. Swap demos and review each other's README</li>
 						<li>Your supervisor. Bring questions, not just updates</li>
-						<li>Explain the bug to a rubber duck first <a class="ref" href="https://en.wikipedia.org/wiki/Rubber_duck_debugging" target="_blank" rel="noopener">🔗<sup>24</sup></a> <span class="emoji">🦆</span></li>
-						<li>Search Stack Overflow, and ask with a small example that shows the problem <a class="ref" href="https://stackoverflow.com/" target="_blank" rel="noopener">🔗<sup>25</sup></a></li>
+						<li>Explain the bug to a rubber duck first<a class="ref" href="#/References"><sup>17</sup></a> <span class="emoji">🦆</span></li>
+						<li>Search Stack Overflow, and ask with a small example that shows the problem<a class="ref" href="#/References"><sup>13</sup></a></li>
 					</ul>
 					<aside class="notes">Being stuck for a week is a choice. Ask after an hour.</aside>
 				</section>
@@ -313,83 +459,153 @@
 			<section id="ToDo">
 				<h2>To do this week</h2>
 				<ol>
-					<li>Register at GitHub <a class="ref" href="https://github.com/" target="_blank" rel="noopener">🔗<sup>4</sup></a> and claim the Student Pack <a class="ref" href="https://education.github.com/pack" target="_blank" rel="noopener">🔗<sup>7</sup></a></li>
-					<li>Create your project repo with a README</li>
+					<li>Register at GitHub<a class="ref" href="#/References"><sup>3</sup></a> and claim the Student Pack<a class="ref" href="#/References"><sup>4</sup></a></li>
+					<li>Create your project repo with a README and the report skeleton</li>
 					<li>Make a project board with ten tasks and mark the "musts"</li>
-					<li>Start your project log</li>
+					<li>Start your project log, and clone the repo on a second machine</li>
 					<li>Book your first supervisor meeting</li>
 				</ol>
 				<aside class="notes">Check next week: everyone shows their repo and board.</aside>
 			</section>
 
 			<section>
-				<section id="Links1">
-					<h2>Links (1 of 2)</h2>
-					<ol class="links">
-						<li><a href="https://revealjs.com/" target="_blank" rel="noopener">reveal.js, the HTML presentation framework</a></li>
-						<li><a href="https://github.com/hakimel/reveal.js" target="_blank" rel="noopener">reveal.js source on GitHub, Hakim El Hattab</a></li>
-						<li><a href="https://knowyourmeme.com/memes/drakeposting" target="_blank" rel="noopener">Know Your Meme: Drakeposting</a></li>
-						<li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
-						<li><a href="https://gitlab.com/" target="_blank" rel="noopener">GitLab</a></li>
-						<li><a href="https://dev.azure.com/" target="_blank" rel="noopener">Azure DevOps</a></li>
-						<li><a href="https://education.github.com/pack" target="_blank" rel="noopener">GitHub Student Developer Pack</a></li>
-						<li><a href="https://www.backblaze.com/blog/the-3-2-1-backup-strategy/" target="_blank" rel="noopener">Backblaze: the 3-2-1 backup strategy</a></li>
-						<li><a href="https://en.wikipedia.org/wiki/Minimum_viable_product" target="_blank" rel="noopener">Minimum viable product</a></li>
-						<li><a href="https://en.wikipedia.org/wiki/MoSCoW_method" target="_blank" rel="noopener">MoSCoW method</a></li>
-						<li><a href="https://en.wikipedia.org/wiki/Hofstadter%27s_law" target="_blank" rel="noopener">Hofstadter's law</a></li>
-						<li><a href="https://knowyourmeme.com/memes/galaxy-brain" target="_blank" rel="noopener">Know Your Meme: Galaxy brain</a></li>
-						<li><a href="https://knowyourmeme.com/memes/distracted-boyfriend" target="_blank" rel="noopener">Know Your Meme: Distracted boyfriend</a></li>
-					</ol>
+				<section id="Questions">
+					<h2>Questions?</h2>
+					<div class="big-emoji">🙋</div>
+					<p class="contact card"><a class="person" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener" data-tip="Mark Crowe, sdevtutors.github.io/mark-crowe">Mark Crowe</a></p>
+					<p class="contact mail"><a href="mailto:SDevTutor@outlook.ie?subject=Final Year Project">SDevTutor@outlook.ie</a></p>
+					<p class="cite"><a href="src/pdf/fyp.pdf" download="final-year-projects-mark-crowe-2026.pdf">Download the slides as a PDF</a>. References are below this slide.</p>
+					<aside class="notes">Leave this up during questions.</aside>
 				</section>
 
-				<section id="Links2">
-					<h2>Links (2 of 2)</h2>
-					<ol class="links" style="--start: 13">
-						<li><a href="https://www.makeareadme.com/" target="_blank" rel="noopener">Make a README</a></li>
-						<li><a href="https://code.visualstudio.com/docs/devcontainers/containers" target="_blank" rel="noopener">VS Code: developing inside a container</a></li>
-						<li><a href="https://xkcd.com/2347/" target="_blank" rel="noopener">xkcd 2347: Dependency</a></li>
-						<li><a href="https://xkcd.com/license.html" target="_blank" rel="noopener">xkcd licence (CC BY-NC 2.5)</a></li>
-						<li><a href="https://www.markdownguide.org/" target="_blank" rel="noopener">Markdown Guide</a></li>
-						<li><a href="https://www.zotero.org/" target="_blank" rel="noopener">Zotero reference manager</a></li>
-						<li><a href="https://knowyourmeme.com/memes/this-is-fine" target="_blank" rel="noopener">Know Your Meme: This is fine (KC Green)</a></li>
-						<li><a href="https://en.wikipedia.org/wiki/There_are_unknown_unknowns" target="_blank" rel="noopener">There are unknown unknowns</a></li>
-						<li><a href="https://docs.github.com/en/issues/planning-and-tracking-with-projects" target="_blank" rel="noopener">GitHub Projects documentation</a></li>
-						<li><a href="https://obsproject.com/" target="_blank" rel="noopener">OBS Studio</a></li>
-						<li><a href="https://en.wikipedia.org/wiki/Rubber_duck_debugging" target="_blank" rel="noopener">Rubber duck debugging</a></li>
-						<li><a href="https://stackoverflow.com/" target="_blank" rel="noopener">Stack Overflow</a></li>
+				<!-- Harvard, alphabetical. Each entry links to its source. data-cite is the short citation the print version shows after each marker. -->
+				<section id="References">
+					<h2>References</h2>
+					<ol class="reflist">
+						<li data-n="1" data-cite="Backblaze, n.d."><a href="https://www.backblaze.com/blog/the-3-2-1-backup-strategy/" target="_blank" rel="noopener">Backblaze (n.d.) <em>The 3-2-1 backup strategy</em>. Available at: https://www.backblaze.com/blog/the-3-2-1-backup-strategy/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="2" data-cite="El Hattab, n.d."><a href="https://revealjs.com/" target="_blank" rel="noopener">El Hattab, H. (n.d.) <em>reveal.js: the HTML presentation framework</em>. Available at: https://revealjs.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="3" data-cite="GitHub, n.d.a"><a href="https://github.com/" target="_blank" rel="noopener">GitHub (n.d.a) <em>GitHub</em>. Available at: https://github.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="4" data-cite="GitHub, n.d.b"><a href="https://education.github.com/pack" target="_blank" rel="noopener">GitHub (n.d.b) <em>GitHub Student Developer Pack</em>. Available at: https://education.github.com/pack (Accessed: 17 December 2026).</a></li>
+						<li data-n="5" data-cite="GitHub, n.d.c"><a href="https://docs.github.com/en/issues/planning-and-tracking-with-projects" target="_blank" rel="noopener">GitHub (n.d.c) <em>Planning and tracking with Projects</em>. Available at: https://docs.github.com/en/issues/planning-and-tracking-with-projects (Accessed: 17 December 2026).</a></li>
+						<li data-n="6" data-cite="GitLab, n.d."><a href="https://gitlab.com/" target="_blank" rel="noopener">GitLab (n.d.) <em>GitLab</em>. Available at: https://gitlab.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="7" data-cite="Make a README, n.d."><a href="https://www.makeareadme.com/" target="_blank" rel="noopener">Make a README (n.d.) <em>Make a README</em>. Available at: https://www.makeareadme.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="8" data-cite="Markdown Guide, n.d."><a href="https://www.markdownguide.org/" target="_blank" rel="noopener">Markdown Guide (n.d.) <em>Markdown Guide</em>. Available at: https://www.markdownguide.org/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="9" data-cite="Microsoft, n.d.a"><a href="https://dev.azure.com/" target="_blank" rel="noopener">Microsoft (n.d.a) <em>Azure DevOps</em>. Available at: https://dev.azure.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="10" data-cite="Microsoft, n.d.b"><a href="https://code.visualstudio.com/docs/devcontainers/containers" target="_blank" rel="noopener">Microsoft (n.d.b) <em>Developing inside a container</em>. Visual Studio Code. Available at: https://code.visualstudio.com/docs/devcontainers/containers (Accessed: 17 December 2026).</a></li>
 					</ol>
+					<aside class="notes">Each line opens its source. Right click returns to the slide you came from.</aside>
+				</section>
+
+				<section id="References2">
+					<h2>References (continued)</h2>
+					<ol class="reflist" start="11">
+						<li data-n="11" data-cite="Munroe, n.d."><a href="https://xkcd.com/2347/" target="_blank" rel="noopener">Munroe, R. (n.d.) <em>Dependency</em>. xkcd 2347. Licence: CC BY-NC 2.5. Available at: https://xkcd.com/2347/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="12" data-cite="OBS Project, n.d."><a href="https://obsproject.com/" target="_blank" rel="noopener">OBS Project (n.d.) <em>OBS Studio</em>. Available at: https://obsproject.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="13" data-cite="Stack Overflow, n.d."><a href="https://stackoverflow.com/" target="_blank" rel="noopener">Stack Overflow (n.d.) <em>Stack Overflow</em>. Available at: https://stackoverflow.com/ (Accessed: 17 December 2026).</a></li>
+						<li data-n="14" data-cite="Wikipedia, n.d.a"><a href="https://en.wikipedia.org/wiki/Hofstadter%27s_law" target="_blank" rel="noopener">Wikipedia (n.d.a) <em>Hofstadter's law</em>. Available at: https://en.wikipedia.org/wiki/Hofstadter%27s_law (Accessed: 17 December 2026).</a></li>
+						<li data-n="15" data-cite="Wikipedia, n.d.b"><a href="https://en.wikipedia.org/wiki/Minimum_viable_product" target="_blank" rel="noopener">Wikipedia (n.d.b) <em>Minimum viable product</em>. Available at: https://en.wikipedia.org/wiki/Minimum_viable_product (Accessed: 17 December 2026).</a></li>
+						<li data-n="16" data-cite="Wikipedia, n.d.c"><a href="https://en.wikipedia.org/wiki/MoSCoW_method" target="_blank" rel="noopener">Wikipedia (n.d.c) <em>MoSCoW method</em>. Available at: https://en.wikipedia.org/wiki/MoSCoW_method (Accessed: 17 December 2026).</a></li>
+						<li data-n="17" data-cite="Wikipedia, n.d.d"><a href="https://en.wikipedia.org/wiki/Rubber_duck_debugging" target="_blank" rel="noopener">Wikipedia (n.d.d) <em>Rubber duck debugging</em>. Available at: https://en.wikipedia.org/wiki/Rubber_duck_debugging (Accessed: 17 December 2026).</a></li>
+						<li data-n="18" data-cite="Wikipedia, n.d.e"><a href="https://en.wikipedia.org/wiki/There_are_unknown_unknowns" target="_blank" rel="noopener">Wikipedia (n.d.e) <em>There are unknown unknowns</em>. Available at: https://en.wikipedia.org/wiki/There_are_unknown_unknowns (Accessed: 17 December 2026).</a></li>
+						<li data-n="19" data-cite="Zotero, n.d."><a href="https://www.zotero.org/" target="_blank" rel="noopener">Zotero (n.d.) <em>Zotero</em>. Available at: https://www.zotero.org/ (Accessed: 17 December 2026).</a></li>
+					</ol>
+					<aside class="notes">Each line opens its source. Right click returns to the slide you came from.</aside>
+				</section>
+
+				<section id="MediaUsed">
+					<h2>Media used</h2>
+					<ol class="reflist">
+						<li data-m="1"><a href="https://knowyourmeme.com/memes/drakeposting" target="_blank" rel="noopener">Drakeposting. Stills from <em>Hotline Bling</em>, Drake (2015). Template from imgflip.</a></li>
+						<li data-m="2"><a href="https://knowyourmeme.com/memes/galaxy-brain" target="_blank" rel="noopener">Galaxy brain (expanding brain). Anonymous (2017). Template from imgflip.</a></li>
+						<li data-m="3"><a href="https://knowyourmeme.com/memes/distracted-boyfriend" target="_blank" rel="noopener">Distracted boyfriend. Stock photo by Antonio Guillem (2015). Template from imgflip.</a></li>
+						<li data-m="4"><a href="https://knowyourmeme.com/memes/this-is-fine" target="_blank" rel="noopener">This is fine. KC Green, <em>Gunshow</em>, “On Fire” (2013). Template from imgflip.</a></li>
+						<li data-m="5"><a href="https://xkcd.com/2347/" target="_blank" rel="noopener">xkcd 2347, Dependency. Randall Munroe. CC BY-NC 2.5.</a></li>
+						<li data-m="6">“You think you’re the first?” Clip from an animated Batman film, DC. Used for teaching. The film’s title was not recorded.</li>
+					</ol>
+					<p class="built-with no-link-icon">Built with <a class="ext" href="https://revealjs.com/"><span class="arj-icon arj-icon-revealjs"></span>Reveal.js</a> and <a class="ext" href="https://github.com/SDevTutors/apocalypse-reveal-js" title="ARJ, Apocalypse Reveal-js"><span class="arj-icon arj-icon-arj"></span>ARJ</a></p>
+					<p>Generative AI: Claude assisted with restyling the slides and drafting the new slides and speaker notes. The presenter is responsible for checking the final content and references.</p>
+					<aside class="notes">Each line opens the meme's Know Your Meme page.</aside>
 				</section>
 			</section>
 
-			<section id="Questions" class="questions">
-				<div class="emoji">🙋</div>
-				<h1>Questions?</h1>
-				<p class="byline"><a href="mailto:SDevTutor@outlook.ie?subject=Final Year Project">SDevTutor@outlook.ie</a></p>
-				<p class="print">
-					Take it with you: <a href="?print-pdf" target="_blank">open the print version</a>, then print and choose Save as PDF.
-				</p>
-				<aside class="notes">Leave this up during questions. The print link gives every slide, including the ones below each topic.</aside>
+			<!-- Exit: the exit button (top right) comes here when the slides have a tab of their own -->
+			<section id="exit" class="exit-slide">
+				<!-- no-number -->
+				<h2>That's all, folks!</h2>
+				<p class="exit-note">Thank you</p>
 			</section>
 
 		</div>
 	</div>
-	<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js" integrity="sha256-lza/PYkY45HowHyFxTdzgA1ABNwl+UiRbjGco3HKiBo=" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js" integrity="sha256-KI/nyyf/aWo+HBN7IrDNEXOVqE26KnA+K/wxNuZWEqg=" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/apocalypse-reveal-js@1.8.15/arj/js/deck-start.js" integrity="sha256-JvNhsm4WngBbWQvmOoQyW5byXelfojNi7O8/wG1mi5g=" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+	<script src="https://sdevtutors.github.io/apocalypse-reveal-js/arj/js/deck-start.js"></script>
 	<script>
-		Reveal.initialize({
+		// Settings only. What each one does is described in the script it belongs to.
+		startDeck({
 			width: 1280,
 			height: 720,
 			margin: 0.06,
-			center: true,
+			center: false, // headings stay at the top, so they don't jump between slides
 			hash: true,
 			history: true, // each slide gets a browser history entry (Firefox back and forward)
 			progress: true,
 			slideNumber: 'h.v',
 			transition: 'none',
 			mouseWheel: false, // arj/js/deck.js handles the wheel
+			scrollActivationWidth: null, // keep the slides on a phone, not one long page
 			plugins: [RevealNotes],
+
+			stackBarLinks: true, // arj/js/deck.js: click a grey bar to go to that slide
+			tapZones: true, // arj/js/deck.js: on a touch screen, tap left to go back, right to go on
+			lock: true, // arj/js/deck.js: the padlock; locked, the mouse changes slides; unlocked, it selects text
+			pinTop: true, // arj/js/deck.js: in a tall window the slide sits at the top, not in the middle
+			draw: true, // arj/js/deck-start.js and deck-draw.js: the pen, or D, draws on a slide
+			drawToolbar: 'top', // tldraw's tools at the top
+			linkIcons: { style: 'favicon-before', newTab: true }, // links to other websites open in a new tab, so the slides stay open // arj/js/link-icons.js; the icons: src/css/icons.css
+			deckControls: { // arj/js/deck-controls.js
+				contentsColumns: 4, contentsRows: 3,
+				contentsColumnsPortrait: 2, contentsRowsPortrait: 2,
+				contentsCaptions: false,
+				contentsPageCount: false,
+				contentsInFlow: false, // next and back step over the contents; the button still opens them
+				numberFormat: 'multilevel', // 8, 8.1 ... or 'flat': 1, 2, 3 ...
+				numberHeadings: 'bullet', // "(5)" on the slide, left of the centred title
+				numberHeadingLevels: ['h2'], // which headings show it
+				sidebarSide: 'left',
+				home: '../../', // arj/js/deck-controls.js: where Exit goes if the tab can't close
+			},
+
+			deckScripts: [ // from the folder deck-start.js is in
+				'link-icons.js',
+				'deck-controls.js',
+				'deck.js',
+				'deck-draw.js',
+				'deck-search.js',
+				'deck-zoom.js',
+			],
 		});
+	</script>
+	<script>
+		// The short link's hover: tinyurl.com/ small, the code to type in large (ARJ places the tip for its
+		// plain text first, so place it again for the new size).
+		function bigShortCode(event) {
+			const link = event.target.closest?.('[data-tip^="tinyurl.com/"]');
+			if (!link) return;
+			requestAnimationFrame(() => {
+				const tip = document.getElementById('ref-tip');
+				const match = tip && /^(tinyurl\.com\/)(\w+)$/.exec(tip.textContent);
+				if (!match) return;
+				tip.innerHTML = `<span class="tip-host">${match[1]}</span><span class="tip-code">${match[2]}</span>`;
+				const box = link.getBoundingClientRect(), margin = 8;
+				const left = Math.min(Math.max(margin, box.left + box.width / 2 - tip.offsetWidth / 2), window.innerWidth - tip.offsetWidth - margin);
+				const above = box.top - tip.offsetHeight - margin;
+				tip.style.left = left + 'px';
+				tip.style.top = (above >= margin ? above : box.bottom + margin) + 'px';
+			});
+		}
+		document.addEventListener('mouseover', bigShortCode);
+		document.addEventListener('focusin', bigShortCode);
 	</script>
 </body>
 

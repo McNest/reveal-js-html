@@ -1,6 +1,6 @@
 # Memes
 
-Images used in the Final Year Projects slides ([fyp.html](../../../fyp.html)). The Assignment 2 TNA deck ([asg2.html](../../../asg2.html)) reuses the Drake, expanding brain, distracted boyfriend and this is fine templates with TNA captions, and cites them in Harvard style as Know Your Meme (n.d.a to n.d.d). Captions are written in the HTML, not burned into the images, so the files here are the blank templates.
+Images used in the Final Year Projects slides ([index.html](../../../index.html)). The Assignment 2 TNA deck ([asg2.html](../../../asg2.html)) reuses the Drake, expanding brain, distracted boyfriend and this is fine templates with TNA captions, and cites them in Harvard style as Know Your Meme (n.d.a to n.d.d). Captions are written in the HTML, not burned into the images, so the files here are the blank templates.
 
 Downloaded 22 October 2026.
 
@@ -18,3 +18,7 @@ Downloaded 22 October 2026.
 - imgflip hosts the blank templates. The template IDs are 181913649 (Drake), 93895088 (Expanding brain), 112126428 (Distracted boyfriend) and 55311130 (This is fine), from <https://api.imgflip.com/get_memes>.
 - The emoji "memes" in the deck (works on my machine, Copilot wrote it) are built in CSS and have no image file.
 - xkcd is licensed for non-commercial use with attribution. The other templates are copyrighted images used as memes, so keep them to teaching use and credit them on the slide.
+
+## Video
+
+`../../video/you-think-your-the-first.mp4`: a 15 second clip from an animated Batman film ("You think you're the first?"), copied on 17 December 2026 from the `SDevTutors/final-year-projects-fyp-presentation` repo, `src/img/`. The film's title was not recorded. It plays on `#FirstQuestion` ("Why the literature review is important"); `you-think-your-the-first.png` is its poster frame.
