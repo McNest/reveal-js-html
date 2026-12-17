@@ -603,3 +603,46 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 	margin: 4px 0 0 !important;
 	border-radius: 0 !important;
 }
+
+/* A bit about me: the name and logo centred; the role, qualifications and AI on the left; languages,
+   frameworks and tools on the right, the first of them level with the role. */
+.reveal #AboutAuthor .author-name {
+	margin: 0 0 6px;
+	text-align: center;
+}
+
+.reveal #AboutAuthor .about-grid {
+	grid-template-columns: 5fr 6fr;
+	gap: 0 36px;
+}
+
+.reveal #AboutAuthor .about-stack h3.about-head:first-child {
+	margin-top: 0;
+}
+
+.reveal #AboutAuthor h3.about-head {
+	margin: 10px 0 6px;
+	font-size: 27px;
+}
+
+.reveal #AboutAuthor .about-me .author-role {
+	margin: 0 0 8px;
+	font-size: 27px;
+}
+
+.reveal #AboutAuthor ul.stack {
+	gap: 8px;
+}
+
+.reveal #AboutAuthor ul.stack li {
+	font-size: 22px;
+	padding: 4px 11px 4px 8px;
+}
+
+.reveal #AboutAuthor .stack-icon.invert { filter: invert(1); }
+
+.reveal #AboutAuthor .stack-emoji {
+	font-family: var(--emoji);
+	font-size: 22px;
+	line-height: 1;
+}
