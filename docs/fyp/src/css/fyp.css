@@ -580,3 +580,10 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 
 /* The certificate icon is black: draw it light on the dark About slide */
 .reveal #AboutAuthor :is(.qual-bsc, .qual-trainer)::before { filter: invert(1); }
+
+/* Keyboard keys: dark keys with light text on the dark theme (ARJ's are white, and the text is light here) */
+.reveal kbd {
+	background: #20364f;
+	color: var(--ink);
+	border-color: var(--accent);
+}
