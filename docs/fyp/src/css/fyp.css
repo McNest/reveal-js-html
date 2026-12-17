@@ -552,3 +552,9 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 .reveal a[href^="https://github.com/"]:not([href*="/blob/"]):not([href*="/tree/"])::before { filter: invert(1); }
 .reveal .exit-slide button[data-deck-exit],
 .reveal .exit-slide button[data-deck-exit] * { color: var(--paper); }
+
+/* Panels are dark cards; memes stay light (their captions are dark on white, as the templates are) */
+.reveal .panel { background: #15263d; border-color: var(--accent); }
+.reveal .panel, .reveal .panel h3, .reveal .panel p, .reveal .panel strong { color: var(--ink); }
+.reveal .panel h3 { color: var(--accent); }
+.reveal .meme { --ink: #1b2432; --navy: #1b2432; color: #1b2432; }
