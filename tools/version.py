@@ -94,6 +94,11 @@ BUCKETS = {
         "source": "docs/asg2/index.html",
         "swaps": {"docs/asg2/index.html": TITLE_SLIDE + META_VERSION + META_DATES},
     },
+    "fyp": {
+        "folder": "docs/fyp/",
+        "source": "docs/fyp/index.html",
+        "swaps": {"docs/fyp/index.html": TITLE_SLIDE + META_VERSION + META_DATES},
+    },
     "site": {
         "folder": None,
         "source": "index.html",
@@ -101,7 +106,7 @@ BUCKETS = {
     },
 }
 # The pages that name the ARJ version they are built with
-GENERATORS = ["docs/memes/index.html", "docs/asg2/index.html"]
+GENERATORS = ["docs/memes/index.html", "docs/asg2/index.html", "docs/fyp/index.html"]
 
 
 def tenth(day):

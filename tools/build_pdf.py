@@ -32,6 +32,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 DECKS = {
     "memes": ("docs/memes/", "docs/memes/src/pdf/memes.pdf"),
     "asg2": ("docs/asg2/", "docs/asg2/src/pdf/asg2.pdf"),
+    "fyp": ("docs/fyp/", "docs/fyp/src/pdf/fyp.pdf"),
 }
 
 # The ARJ repository: C:/Users/user/GitHub/SDevTutors/apocalypse-reveal-js
