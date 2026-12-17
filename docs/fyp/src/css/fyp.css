@@ -754,3 +754,43 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 
 /* Qualifications and Languages start level */
 .reveal #AboutAuthor .about-me h3.about-head:first-child { margin-top: 0; }
+
+/* Picture-only slides and small memes */
+.reveal .first-split { align-items: center; }
+.reveal .small-meme { text-align: center; }
+.reveal .small-meme .meme { margin: 0 auto; }
+.reveal .small-meme .meme-credit { margin-top: 4px; }
+
+.reveal figure.docker-meme { margin: 0 auto; text-align: center; }
+.reveal figure.docker-meme img { height: 440px; width: auto; max-width: none; margin: 0 auto; }
+
+/* Film quotes on content slides */
+.reveal .slide-quote {
+	margin: 0.8em 0 0;
+	padding-left: 18px;
+	border-left: 4px solid var(--accent);
+	font-size: 24px;
+	line-height: 1.3;
+	font-style: italic;
+	color: var(--ink);
+}
+.reveal .slide-quote cite { display: block; margin-top: 0.15em; font-style: normal; font-size: 0.85em; color: var(--muted); }
+.reveal .slide-quote cite i { font-style: italic; }
+
+/* Scope slide: a compact brain strip */
+.reveal #Scope .brain.small { margin-top: 12px; grid-template-columns: repeat(4, 200px); }
+.reveal #Scope .brain.small .pic { height: 64px; background-size: 405px 568px; }
+.reveal #Scope .brain.small .b1 .pic { background-position: -203px -31px; }
+.reveal #Scope .brain.small .b2 .pic { background-position: -203px -176px; }
+.reveal #Scope .brain.small .b3 .pic { background-position: -203px -313px; }
+.reveal #Scope .brain.small .b4 .pic { background-position: -203px -455px; }
+.reveal #Scope .brain.small .text { padding: 4px 8px; font-size: 20px; }
+.reveal #Scope .meme-credit { margin-top: 6px; font-size: 22px; }
+.reveal figure.docker-meme { width: fit-content; background: #fff; }
+
+/* Title slide: room above the title and below its bar (the PDF showed it too close to the top and to the bar) */
+.reveal .slides .arj-title { padding-top: 24px; }
+.reveal .arj-title h1 { margin-top: 0; padding-bottom: 26px; margin-bottom: 26px; }
+@media print {
+	html.print-pdf .reveal .slides .pdf-page > section.arj-title { padding-top: 30px; }
+}
