@@ -7,3 +7,16 @@
  * A new site: one line here, and its icon in ../img/favicons/.
  *********************************************************/
 .reveal a[href*="knowyourmeme.com"]::before { background-image: url("../img/favicons/knowyourmeme.png"); } /* Know Your Meme */
+
+/* Final Year Projects: more sites. Their icons come from Simple Icons (CC0) on jsDelivr, as one-colour
+   marks; they are black, so the dark deck draws them light (fyp.css, "Site icons") */
+.reveal a[href*="zotero.org"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/zotero.svg"); }
+.reveal a[href*="obsproject.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/obsstudio.svg"); }
+.reveal a[href*="markdownguide.org"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/markdown.svg"); }
+.reveal a[href*="stackoverflow.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/stackoverflow.svg"); }
+.reveal a[href*="gitlab.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/gitlab.svg"); }
+.reveal a[href*="dev.azure.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/azuredevops.svg"); }
+.reveal a[href*="code.visualstudio.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/visualstudiocode.svg"); }
+.reveal a[href*="wikipedia.org"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/wikipedia.svg"); }
+.reveal a[href*="backblaze.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/backblaze.svg"); }
+.reveal a[href*="makeareadme.com"]::before { background-image: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/readme.svg"); }

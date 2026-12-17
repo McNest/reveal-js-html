@@ -646,3 +646,75 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 	font-size: 22px;
 	line-height: 1;
 }
+
+/*********************************************************
+ * Site icons, the number circle, icon lists, and the way back
+ *********************************************************/
+/* One-colour site marks are black: draw them light on the dark slides (not on the references list,
+   where the number and link icon are shown by the marker, nor the favicons that have their own colour) */
+.reveal a:is([href*="github.com"], [href*="zotero.org"], [href*="obsproject.com"], [href*="markdownguide.org"],
+	[href*="stackoverflow.com"], [href*="gitlab.com"], [href*="dev.azure.com"], [href*="code.visualstudio.com"],
+	[href*="wikipedia.org"], [href*="backblaze.com"], [href*="makeareadme.com"]):not([href*="/blob/"]):not([href*="/tree/"])::before {
+	filter: invert(1);
+}
+
+/* Heading number: a circle, top left, in the deck's colours */
+.reveal .heading-number.corner {
+	top: 4px;
+	left: 4px;
+	min-width: 60px;
+	height: 60px;
+	border: 4px solid var(--accent);
+	border-radius: 30px;
+	background: #15263d;
+	color: var(--ink);
+	font-size: 28px;
+}
+
+/* Icon lists: a teal icon in front of each item, level with its first line */
+.reveal ul.icon-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.reveal ul.icon-list li {
+	display: flex !important;
+	align-items: flex-start;
+	gap: 18px;
+	padding-left: 0 !important;
+	margin: 0 0 16px;
+}
+
+.reveal ul.icon-list li::before {
+	content: "";
+	position: static !important;
+	transform: none !important;
+	flex: none;
+	width: 40px !important;
+	height: 40px !important;
+	margin: 0 !important;
+	border-radius: 0 !important;
+	background: var(--ic) center / contain no-repeat !important;
+}
+
+.reveal .ic-file-md { --ic: url("../img/icons/file-md.svg"); }
+.reveal .ic-shield-refresh { --ic: url("../img/icons/shield-refresh.svg"); }
+.reveal .ic-laptop { --ic: url("../img/icons/laptop.svg"); }
+.reveal .ic-server-remove { --ic: url("../img/icons/server-remove.svg"); }
+.reveal .ic-application { --ic: url("../img/icons/application-brackets-outline.svg"); }
+
+/* The way back after a jump to another slide (a link, the contents, a typed number) */
+.reveal .jump-back {
+	position: fixed;
+	right: 130px;
+	bottom: 56px;
+	z-index: 30;
+	padding: 6px 14px;
+	border: 2px solid var(--accent);
+	border-radius: 6px;
+	background: var(--accent);
+	color: var(--paper);
+	font: 700 20px/1.2 Arial, Helvetica, sans-serif;
+	cursor: pointer;
+}
