@@ -794,3 +794,6 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 @media print {
 	html.print-pdf .reveal .slides .pdf-page > section.arj-title { padding-top: 30px; }
 }
+@media print {
+	html.print-pdf .reveal .arj-title h1 { margin-top: 22px; }
+}
