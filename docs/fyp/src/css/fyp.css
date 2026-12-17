@@ -558,3 +558,21 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 .reveal .panel, .reveal .panel h3, .reveal .panel p, .reveal .panel strong { color: var(--ink); }
 .reveal .panel h3 { color: var(--accent); }
 .reveal .meme { --ink: #1b2432; --navy: #1b2432; color: #1b2432; }
+
+/* Title slide: the film quote, centred under the name and date */
+.reveal .arj-title .title-quote {
+	margin: 0.9em 0 0;
+	font-size: 27px;
+	line-height: 1.3;
+	text-align: center;
+	color: var(--ink);
+}
+
+.reveal .arj-title .title-quote cite {
+	display: block;
+	margin-top: 0.15em;
+	font-style: normal;
+	color: var(--muted);
+}
+
+.reveal .arj-title .title-quote cite i { font-style: italic; }

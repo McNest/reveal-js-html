@@ -35,6 +35,7 @@ The meme bank has a TinyURL, <https://tinyurl.com/4u26rwnh>, on its title slide,
 | Short link                     | Goes to                                                     |
 |--------------------------------|-------------------------------------------------------------|
 | <https://tinyurl.com/4u26rwnh> | <https://mcnest.github.io/reveal-js-html/docs/memes/>       |
+| <https://tinyurl.com/yzud8y3k> | <https://mcnest.github.io/reveal-js-html/docs/fyp/>         |
 | <https://tinyurl.com/42m5nncm> | Old: the meme bank's first address (`memes.html`), now gone |
 
 ## Tools
