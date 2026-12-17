@@ -724,3 +724,33 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 
 /* Picture-only slides (the memes): a blank heading keeps the number circle and leaves clear space above the picture */
 .reveal h2.blank-heading { margin-bottom: 8px; }
+
+/* In the PDF the heading sits higher, and the number circle used to touch the short bar under it
+   (slides 1 and 2): a smaller circle, raised, leaves a gap */
+@media print {
+	.reveal .heading-number.corner {
+		top: -8px;
+		min-width: 52px;
+		height: 52px;
+		border-radius: 26px;
+		font-size: 26px;
+	}
+}
+
+/* Questions: the big emoji at the left of the body, the contact lines beside it */
+.reveal .questions-body {
+	display: flex;
+	align-items: center;
+	gap: 48px;
+	margin-top: 24px;
+}
+
+.reveal .questions-body .big-emoji {
+	flex: none;
+	margin: 0;
+}
+
+.reveal .questions-contact { flex: 1; }
+
+/* Qualifications and Languages start level */
+.reveal #AboutAuthor .about-me h3.about-head:first-child { margin-top: 0; }

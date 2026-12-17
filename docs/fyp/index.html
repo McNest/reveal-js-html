@@ -81,7 +81,6 @@
 				<p class="author-name"><a class="ext" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener" title="sdevtutors.github.io/mark-crowe"><img class="inline-logo" src="src/img/logo/mc-logo-circle.png" alt="" />Mark Crowe</a></p>
 				<div class="about-grid">
 					<div class="about-me">
-						<p class="author-role">Software Development / Tutor</p>
 						<h3 class="about-head">Qualifications</h3>
 						<ul class="quals">
 							<li class="qual-msc">MSc in Software Design with Cloud Computing (2027)</li>
@@ -156,8 +155,10 @@
 					</ul>
 					<div class="panel">
 						<h3>Try it</h3>
-						<p><kbd>→</kbd> next topic &nbsp; <kbd>↓</kbd> more on it</p>
-						<p><kbd>Esc</kbd> overview &nbsp; <kbd>S</kbd> notes</p>
+						<p><kbd>→</kbd> next topic</p>
+						<p><kbd>↓</kbd> more on a topic</p>
+						<p><kbd>Esc</kbd> overview</p>
+						<p><kbd>S</kbd> speaker notes</p>
 					</div>
 				</div>
 				<aside class="notes">Thank the reveal.js project. Show the overview with Esc so they see the grid of topics.</aside>
@@ -166,12 +167,22 @@
 			<section>
 				<section id="FirstFYP">
 					<h2>Your (first) final year project</h2>
-					<ul>
-						<li>For most students the FYP is the <strong>first</strong> large solo project, and the <strong>final</strong> one in college</li>
-						<li>Nobody has managed one before, so nobody knows the traps</li>
-						<li>What can we learn from past students?</li>
-					</ul>
-					<aside class="notes">Ask: who has built anything bigger than a lab before? Usually very few hands.</aside>
+					<div class="split first-split">
+						<ul>
+							<li>For most students the FYP is the <strong>first</strong> large solo project, and the <strong>final</strong> one in college</li>
+							<li>Nobody has managed one before, so nobody knows the traps</li>
+							<li>What can we learn from past students?</li>
+						</ul>
+						<div class="small-meme">
+							<div class="meme overlay drake small" role="img" aria-label="Drake meme. No: waiting for a lecture on how to run your project. Yes: starting the habits this week.">
+								<img src="src/img/meme/drake.jpg" alt="" />
+								<span class="cap no">Waiting for a lecture on how to run your project</span>
+								<span class="cap yes">Starting the habits this week</span>
+							</div>
+							<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>1</sup></a></p>
+						</div>
+					</div>
+					<aside class="notes">Ask: who has built anything bigger than a lab before? Usually very few hands. Drake: start the habits, don't wait for the lecture.</aside>
 				</section>
 
 				<section id="TheGap">
@@ -191,16 +202,6 @@
 					<aside class="notes">This is the training gap. Everything after this slide is a habit, not a topic.</aside>
 				</section>
 
-				<section id="Drake">
-					<h2 class="blank-heading">&nbsp;</h2>
-					<div class="meme overlay drake" role="img" aria-label="Drake meme. No: waiting for a lecture on how to run your project. Yes: starting the habits this week.">
-						<img src="src/img/meme/drake.jpg" alt="" />
-						<span class="cap no">Waiting for a lecture on how to run your project</span>
-						<span class="cap yes">Starting the habits this week</span>
-					</div>
-					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>1</sup></a> – Start the habits, don’t wait for the lecture</p>
-					<aside class="notes">Quick laugh, move on.</aside>
-				</section>
 			</section>
 
 			<section>
@@ -284,32 +285,17 @@
 							<p>It always takes longer than you expect, even when you allow for this law<a class="ref" href="#/References"><sup>14</sup></a></p>
 						</div>
 					</div>
-					<aside class="notes">Ask each student to name their one "must" feature out loud.</aside>
-				</section>
-
-				<section id="GalaxyBrain">
-					<h2 class="blank-heading">&nbsp;</h2>
-					<div class="meme brain" role="img" aria-label="Expanding brain meme. An app. An app with AI. An app with AI, blockchain, AR and a social network. One feature that works, demoed on time.">
+					<div class="meme brain small" role="img" aria-label="Expanding brain meme. An app. An app with AI. An app with AI and more. One feature that works, demoed on time.">
 						<div class="b1"><div class="pic"></div><div class="text">An app</div></div>
 						<div class="b2"><div class="pic"></div><div class="text">An app with AI</div></div>
-						<div class="b3"><div class="pic"></div><div class="text">An app with AI, blockchain, AR and it's also a social network</div></div>
+						<div class="b3"><div class="pic"></div><div class="text">An app with AI, blockchain and AR</div></div>
 						<div class="b4"><div class="pic"></div><div class="text">One feature that works, demoed on time</div></div>
 					</div>
 					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>2</sup></a> – One feature that works beats five that nearly do</p>
-					<aside class="notes">The last panel is the enlightened one. Examiners mark what works.</aside>
+					<aside class="notes">Ask each student to name their one "must" feature out loud. The last brain is the enlightened one: examiners mark what works.</aside>
 				</section>
 
-				<section id="DistractedBoyfriend">
-					<h2 class="blank-heading">&nbsp;</h2>
-					<div class="meme overlay boyfriend" role="img" aria-label="Distracted boyfriend meme. You, in week 9, looking at a new shiny framework, while the stack you already planned looks on.">
-						<img src="src/img/meme/distracted-boyfriend.jpg" alt="" />
-						<span class="cap impact shiny">New shiny framework</span>
-						<span class="cap impact you">You, week 9</span>
-						<span class="cap impact planned">The stack you planned</span>
-					</div>
-					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>3</sup></a> – Put the shiny thing in “future work”</p>
-					<aside class="notes">Changing stack late costs weeks. Write the shiny thing into "future work" in the report instead.</aside>
-				</section>
+
 			</section>
 
 			<section>
@@ -326,11 +312,10 @@
 
 				<section id="WorksOnMyMachine">
 					<h2 class="blank-heading">&nbsp;</h2>
-					<div class="meme vs" role="img" aria-label="Meme. It works on my machine. Then we'll ship your machine.">
-						<div><span class="impact">It works on my machine</span><span class="emoji">🤷</span></div>
-						<div><span class="emoji">💻📦</span><span class="impact">Then we'll ship your machine</span></div>
-					</div>
-					<p class="meme-credit">Or use a <a href="https://code.visualstudio.com/docs/devcontainers/containers" target="_blank" rel="noopener">dev container</a>, so it works on every machine<a class="ref" href="#/References"><sup>10</sup></a></p>
+					<figure class="meme docker-meme">
+						<img src="src/img/meme/finding-neverland-docker.jpg" alt="Finding Neverland meme. A child says: but it worked on my computer. The man says: we are not giving the client your computer, are we? And that is how Docker was born." />
+					</figure>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>6</sup></a> – Or use a <a href="https://code.visualstudio.com/docs/devcontainers/containers" target="_blank" rel="noopener">dev container</a>, so it works on every machine<a class="ref" href="#/References"><sup>10</sup></a></p>
 					<aside class="notes">Try your project on a lab machine or a friend's laptop before demo day.</aside>
 				</section>
 
@@ -344,7 +329,7 @@
 							<li>Pin your package versions</li>
 							<li>List every library in the report</li>
 							<li>Don't update anything the week before the demo</li>
-							<li class="cite"><a class="ref media" href="#/MediaUsed"><sup>5</sup></a> – xkcd 2347, Randall Munroe<a class="ref" href="#/References"><sup>11</sup></a></li>
+							<li class="cite"><a class="ref media" href="#/MediaUsed"><sup>4</sup></a> – xkcd 2347, Randall Munroe<a class="ref" href="#/References"><sup>11</sup></a></li>
 						</ul>
 					</div>
 					<aside class="notes">An update the week before the demo is how working code stops working.</aside>
@@ -394,7 +379,7 @@
 						<span class="cap impact top">Week 12</span>
 						<span class="cap impact bottom">Report: 0 words</span>
 					</div>
-					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>4</sup></a> – It is not fine. Write a little every week</p>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>3</sup></a> – It is not fine. Write a little every week</p>
 					<aside class="notes">It is not fine.</aside>
 				</section>
 			</section>
@@ -506,10 +491,15 @@
 			<section>
 				<section id="Questions">
 					<h2>Questions?</h2>
-					<div class="big-emoji">🙋</div>
-					<p class="contact card"><a class="person" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener" data-tip="Mark Crowe, sdevtutors.github.io/mark-crowe">Mark Crowe</a></p>
-					<p class="contact mail"><a href="mailto:SDevTutor@outlook.ie?subject=Final Year Project">SDevTutor@outlook.ie</a></p>
-					<p class="cite"><a href="src/pdf/fyp.pdf" download="final-year-projects-mark-crowe-2026.pdf">Download the slides as a PDF</a>. References are below this slide.</p>
+					<div class="questions-body">
+						<div class="big-emoji" aria-hidden="true">🙋</div>
+						<div class="questions-contact">
+						<p class="contact card"><a class="person" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener" data-tip="Mark Crowe, sdevtutors.github.io/mark-crowe">Mark Crowe</a></p>
+						<p class="contact mail"><a href="mailto:SDevTutor@outlook.ie?subject=Final Year Project">SDevTutor@outlook.ie</a></p>
+						<p class="cite"><a href="src/pdf/fyp.pdf" download="final-year-projects-mark-crowe-2026.pdf">Download the slides as a PDF</a>. References are below this slide.</p>
+
+						</div>
+					</div>
 					<aside class="notes">Leave this up during questions.</aside>
 				</section>
 
