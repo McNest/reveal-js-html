@@ -13,7 +13,7 @@
 <footer class="slide-footer no-link-icon">
 <p class="footer-rights">© [Year] [Your name]</p>
 <p class="deck-version-line">Version <span class="deck-version">0.1.0</span></p>
-<p class="deck-url"><a class="ext" target="_blank" rel="noopener" href="https://mcnest.github.io/reveal-js-html/docs/template/markdown.html">mcnest.github.io/reveal-js-html/docs/template/markdown.html</a></p>
+<p class="deck-url"><a class="ext" target="_blank" rel="noopener" href="https://mcnest.github.io/reveal-js-html/docs/midnight-teal-reveal-js-template/markdown.html">mcnest.github.io/reveal-js-html/docs/midnight-teal-reveal-js-template/markdown.html</a></p>
 </footer>
 
 Note:

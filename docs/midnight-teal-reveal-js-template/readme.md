@@ -1,6 +1,6 @@
-# Slide deck template
+# midnight-teal-reveal-js-template
 
-A blank deck in the dark blue and teal theme (reveal.js 5.1.0 and ARJ 1.8.15), to copy for a new talk. Two versions of the same seven slides:
+A blank deck in the **Midnight Teal** theme, dark blue (`#101d31`) with teal (`#67d8d0`) accents (reveal.js 5.1.0 and ARJ 1.8.15), to copy for a new talk. Two versions of the same seven slides:
 
 | File                           | What it is                                                                 |
 |--------------------------------|----------------------------------------------------------------------------|
@@ -23,8 +23,8 @@ A blank deck in the dark blue and teal theme (reveal.js 5.1.0 and ARJ 1.8.15), t
 2. Search for `[` in the files and replace each `[Placeholder]`.
 3. Change the canonical address, the footer address, the date and the version.
 4. Add slides by copying a `<section>` (HTML) or a block between `---` lines (Markdown).
-5. Try it: `python tools/serve.py` from the repository's folder, then open <http://localhost:8008/docs/template/>.
+5. Try it: `python tools/serve.py` from the repository's folder, then open <http://localhost:8008/docs/midnight-teal-reveal-js-template/>.
 
 Citations: a link marker (`<a class="ref" href="#/References"><sup>n</sup></a>`) after the text it supports, with the matching `data-n` entry on References; a picture marker (`ref media`) in a caption, with its `data-m` entry on Media used. The rules for every deck: [slide-rules.md](../../slide-rules.md).
 
-`src/css/template.css` is copied from the Final Year Projects deck, so it also holds styles this template does not use (memes, video, icon lists). Delete what you don't need.
+`src/css/midnight-teal.css` is copied from the Final Year Projects deck, so it also holds styles this template does not use (memes, video, icon lists). Delete what you don't need.
