@@ -12,13 +12,13 @@ Slide decks by [Mark Crowe](https://sdevtutors.github.io/mark-crowe/), made with
 
 ---
 
-| Page                                      | What it is                                                                          |
-|-------------------------------------------|-------------------------------------------------------------------------------------|
-| [index.html](index.html)                  | The list of decks: start here                                                       |
-| [memes/index.html](docs/memes/index.html) | Meme Bank: film and TV quotes for memes. Short link: <https://tinyurl.com/4u26rwnh> |
-| [memes.md](docs/memes/memes.md)           | The meme bank as text: every slide in `index.html` comes from this file             |
-| [fyp/index.html](docs/fyp/index.html)     | Final Year Projects: the habits nobody teaches you (was `index.html`)               |
-| [asg2/index.html](docs/asg2/index.html)   | Training Needs Analysis: purpose, benefits, methods and process                     |
+| Page                                                                                            | What it is                                                                                                                                                                                                           |
+|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [index.html](index.html)                                                                        | The list of decks: start here                                                                                                                                                                                        |
+| [memes/index.html](docs/memes/index.html)                                                       | Meme Bank: film and TV quotes for memes. Short link: <https://tinyurl.com/4u26rwnh>                                                                                                                                  |
+| [memes.md](docs/memes/memes.md)                                                                 | The meme bank as text: every slide in `index.html` comes from this file                                                                                                                                              |
+| [fyp/index.html](docs/fyp/index.html)                                                           | Final Year Projects: the habits nobody teaches you (was `index.html`)                                                                                                                                                |
+| [asg2/index.html](docs/asg2/index.html)                                                         | Training Needs Analysis: purpose, benefits, methods and process                                                                                                                                                      |
 | [midnight-teal-reveal-js-template/index.html](docs/midnight-teal-reveal-js-template/index.html) | A blank deck to copy (HTML), and [midnight-teal-reveal-js-template/markdown.html](docs/midnight-teal-reveal-js-template/markdown.html) (Markdown, from [slides.md](docs/midnight-teal-reveal-js-template/slides.md)) |
 
 How a deck is laid out (title slide, captions, references, the end slides): [slide-rules.md](slide-rules.md).
@@ -43,9 +43,9 @@ The meme bank has a TinyURL, <https://tinyurl.com/4u26rwnh>, on its title slide,
 
 Run them from this folder (the repository's); each one's own notes say more.
 
-| Command                          | What it does                                                                                       |
-|----------------------------------|----------------------------------------------------------------------------------------------------|
-| `python tools/serve.py`          | Serves the decks at <http://localhost:8008/>, for trying a change                                  |
-| `python tools/version.py`        | Each deck's version (and "site", everything else): each deck counts its own changes. `--write memes` is one more change to that deck: its new version and date on its title slide |
-| `python tools/build_pdf.py`      | Rebuilds each deck's PDF (`docs/*/src/pdf/`) from its print version, with the ARJ clone beside this one if there is one. Needs Node 22+ and Edge or Chrome |
-| `python tools/commit.py`         | One commit for each deck that changed, and one for everything else: each gets one more version, and its commit is named by the deck and that version, nothing else ("memes 1.8.9"). `--pdf` rebuilds a changed deck's PDF first. Never pushes: amend or undo first if you like (`git reset --soft HEAD~1`), then push |
+| Command                     | What it does                                                                                                                                                                                                                                                                                                          |
+|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `python tools/serve.py`     | Serves the decks at <http://localhost:8008/>, for trying a change                                                                                                                                                                                                                                                     |
+| `python tools/version.py`   | Each deck's version (and "site", everything else): each deck counts its own changes. `--write memes` is one more change to that deck: its new version and date on its title slide                                                                                                                                     |
+| `python tools/build_pdf.py` | Rebuilds each deck's PDF (`docs/*/src/pdf/`) from its print version, with the ARJ clone beside this one if there is one. Needs Node 22+ and Edge or Chrome                                                                                                                                                            |
+| `python tools/commit.py`    | One commit for each deck that changed, and one for everything else: each gets one more version, and its commit is named by the deck and that version, nothing else ("memes 1.8.9"). `--pdf` rebuilds a changed deck's PDF first. Never pushes: amend or undo first if you like (`git reset --soft HEAD~1`), then push |
