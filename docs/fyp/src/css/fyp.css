@@ -801,3 +801,16 @@ html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
 /* Works on my machine, beside the list */
 .reveal .still-split { align-items: start; }
 .reveal .still-split figure.docker-meme img { height: 400px; }
+
+/* Exit: a Looney Tunes-style end card (as in the AWS deck): rings, the logo in the middle, the words in a script font */
+.reveal .exit-slide h2{border:0;background:none!important;box-shadow:none;text-decoration:none}
+.reveal .exit-slide h2::after,.reveal .exit-slide h2::before{content:none!important}
+.reveal .exit-card{display:flex;flex-direction:column;align-items:center;margin-top:10px}
+.reveal .exit-rings{width:300px;height:300px;border-radius:50%;display:grid;place-items:center;
+  background:repeating-radial-gradient(circle at center,#c1121f 0 13px,#f4a261 13px 18px,#c1121f 18px 31px,#101d31 31px 34px);
+  box-shadow:0 0 0 6px #101d31,0 0 0 10px #f4a261}
+.reveal .exit-rings img{width:118px;height:118px;border-radius:50%;background:#fff;padding:6px;margin:0;box-shadow:0 0 0 6px #101d31}
+.reveal .exit-slide h2.exit-words{font-family:"Lobster",cursive;font-weight:400;font-size:84px;letter-spacing:0;margin:18px 0 6px;color:#fff;
+  text-shadow:3px 3px 0 #c1121f}
+html.print-pdf .reveal .exit-slide h2.exit-words{margin-top:18px!important}
+html.print-pdf .reveal .slides section.exit-slide{flex-direction:column!important;align-items:center!important;justify-content:center!important}

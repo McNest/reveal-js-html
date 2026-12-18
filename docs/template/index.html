@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+	<title>Slide Deck Template</title>
+	<meta name="author" content="Mark Crowe" />
+	<meta name="description" content="A blank reveal.js and ARJ deck to copy: title, about the author, a content slide, sources, questions, references and media used." />
+	<meta name="generator" content="reveal.js 5.1.0 and ARJ 1.8.15, Apocalypse Reveal-js" />
+	<link rel="icon" href="favicon.ico" />
+	<link rel="canonical" href="https://mcnest.github.io/reveal-js-html/docs/template/" />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" integrity="sha256-GqjoTJyry/5NlbGYef5IucLF5tVFdMvmebwi7bn+ErY=" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" integrity="sha256-nLxQgnl9k48O54Ayh5ChMa49e8XAnBdud5J8F08p5go=" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apocalypse-reveal-js@1.8.15/arj/css/arj.css" integrity="sha256-f1qbo8ChatDuQzLpbo5emr6bruCNcjXypUVXrYmjfxE=" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apocalypse-reveal-js@1.8.15/arj/css/deck-controls.css" integrity="sha256-3wAgAa+z4qA4JCAOwsp1vZq+PMK/C/jJApBvYEU6EtY=" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" />
+	<link rel="stylesheet" href="src/css/icons.css" />
+	<link rel="stylesheet" href="src/css/template.css" />
+</head>
+
+<!--
+	TEMPLATE (HTML version). The Markdown version is markdown.html, with its slides in slides.md.
+	To use it: copy this folder, then search for [BRACKETS] and replace each one.
+
+	Citations work like Wikipedia footnotes:
+	  link icon + n      a reference, placed on the text it supports. Hover for the entry,
+	                     click to jump to its line on References. Numbered alphabetically.
+	  picture icon n -   a figure label at the start of a caption. Click to jump to Media used.
+	The entries (data-n, data-m, data-cite) on the last slides are the one place to edit.
+	Slide rules: ../../slide-rules.md. Serve with: python tools/serve.py (from the repository's folder).
+-->
+
+<body>
+	<div class="reveal">
+		<div class="slides">
+
+			<!-- 1. Title -->
+			<section id="TitleSlide" class="title-slide arj-title">
+				<h1>[Deck title]</h1>
+				<div class="title-body no-link-icon">
+					<div class="title-text">
+						<h3>[A line about what the slides are for]</h3>
+						<p class="byline"><a class="person ext" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener"><img class="logo" src="src/img/logo/mc-logo.png" alt="" />[Your name]</a></p>
+						<p class="byline"><span class="calendar" aria-hidden="true">📅</span><time class="deck-date" datetime="2026-12-18T12:00:00+00:00">[Month Year]</time></p>
+						<p class="title-quote">"[A quote that fits the talk.]" <cite>– [Who said it], <i>[Film or book]</i> ([Year])</cite></p>
+						<p class="built-with">Built with <a class="ext" href="https://revealjs.com/"><span class="arj-icon arj-icon-revealjs"></span>Reveal.js</a> and <a class="ext" href="https://github.com/SDevTutors/apocalypse-reveal-js" title="ARJ, Apocalypse Reveal-js"><span class="arj-icon arj-icon-arj"></span>ARJ</a></p>
+					</div>
+				</div>
+				<footer class="slide-footer no-link-icon">
+					<p class="footer-rights">© [Year] [Your name]</p>
+					<p class="deck-version-line">Version <span class="deck-version">0.1.0</span></p>
+					<p class="deck-url"><a class="ext" target="_blank" rel="noopener" href="https://mcnest.github.io/reveal-js-html/docs/template/">mcnest.github.io/reveal-js-html/docs/template/</a></p>
+				</footer>
+				<aside class="notes">Introduce yourself and say what the talk is for.</aside>
+			</section>
+
+			<!-- 2. About the author: not numbered -->
+			<section id="AboutAuthor">
+				<!-- no-number -->
+				<h2>A bit about me</h2>
+				<p class="author-name"><a class="ext" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener"><img class="inline-logo" src="src/img/logo/mc-logo-circle.png" alt="" />[Your name]</a></p>
+				<div class="about-grid">
+					<div class="about-me">
+						<h3 class="about-head">Qualifications</h3>
+						<ul class="quals">
+							<li class="qual-msc">[Your latest qualification]</li>
+							<li class="qual-bsc">[An earlier qualification]</li>
+						</ul>
+					</div>
+					<div class="about-stack">
+						<h3 class="about-head">Languages</h3>
+						<ul class="stack" aria-label="Programming languages">
+							<li><img class="stack-icon" src="src/img/icons/java.svg" alt="" />Java</li>
+							<li><img class="stack-icon" src="src/img/icons/python.svg" alt="" />Python</li>
+							<li><img class="stack-icon" src="src/img/icons/database.svg" alt="" />SQL</li>
+						</ul>
+						<h3 class="about-head">Tools</h3>
+						<ul class="stack" aria-label="Tools">
+							<li><img class="stack-icon" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="" />Git</li>
+							<li><img class="stack-icon" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vscode/vscode-original.svg" alt="" />VS Code</li>
+						</ul>
+					</div>
+				</div>
+				<aside class="notes">Ten seconds: who you are and why you can talk about this.</aside>
+			</section>
+
+			<!-- 3. A content slide: copy this one -->
+			<section>
+				<section id="Content">
+					<h2>[A slide title]</h2>
+					<ul>
+						<li>[A point, with a reference after it]<a class="ref" href="#/References"><sup>1</sup></a></li>
+						<li>[A point with a <a href="https://revealjs.com/" target="_blank" rel="noopener">link</a>]</li>
+						<li>[A point]</li>
+					</ul>
+					<p class="slide-quote">“[A film quote for this slide.]” <cite>– [Who], <i>[Film]</i> ([Year])</cite></p>
+					<aside class="notes">What to say. About a minute a slide.</aside>
+				</section>
+
+				<!-- A blank slide: only the number and the space for a picture -->
+				<section id="Picture">
+					<h2 class="blank-heading">&nbsp;</h2>
+					<p class="meme-credit"><a class="ref media" href="#/MediaUsed"><sup>1</sup></a> – [Caption for the picture]</p>
+					<aside class="notes">A slide with only a picture keeps a blank heading, so it still has its number.</aside>
+				</section>
+			</section>
+
+			<!-- 4. Sources and links -->
+			<section id="Sources">
+				<h2>Sources</h2>
+				<ul>
+					<li><a href="https://github.com/mcnest/reveal-js-html" target="_blank" rel="noopener">These slides: source on GitHub</a></li>
+					<li><a href="https://revealjs.com/" target="_blank" rel="noopener">reveal.js</a>, the presentation framework</li>
+					<li><a href="https://github.com/SDevTutors/apocalypse-reveal-js" target="_blank" rel="noopener">ARJ</a>, the theme and tools on top of it</li>
+					<li>[Your own sources: the report, the repository, the data]</li>
+				</ul>
+				<aside class="notes">Where the slides, the code and the evidence can be found.</aside>
+			</section>
+
+			<section>
+				<!-- 5. Questions -->
+				<section id="Questions">
+					<h2>Questions?</h2>
+					<div class="questions-body">
+						<div class="big-emoji" aria-hidden="true">🙋</div>
+						<div class="questions-contact">
+							<p class="contact card"><a class="person" href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener">[Your name]</a></p>
+							<p class="contact mail"><a href="mailto:you@example.com?subject=[Subject]">you@example.com</a></p>
+							<p class="cite">References are below this slide.</p>
+						</div>
+					</div>
+					<aside class="notes">Leave this up during questions.</aside>
+				</section>
+
+				<!-- Harvard, alphabetical. Each entry links to its source. data-cite is the short citation the print version shows after each marker. -->
+				<section id="References">
+					<h2>References</h2>
+					<ol class="reflist">
+						<li data-n="1" data-cite="El Hattab, n.d."><a href="https://revealjs.com/" target="_blank" rel="noopener">El Hattab, H. (n.d.) <em>reveal.js: the HTML presentation framework</em>. Available at: https://revealjs.com/ (Accessed: [Day Month Year]).</a></li>
+						<li data-n="2" data-cite="SDev Tutors, n.d."><a href="https://github.com/SDevTutors/apocalypse-reveal-js" target="_blank" rel="noopener">SDev Tutors (n.d.) <em>ARJ, Apocalypse Reveal-js</em>. Available at: https://github.com/SDevTutors/apocalypse-reveal-js (Accessed: [Day Month Year]).</a></li>
+					</ol>
+					<aside class="notes">Each line opens its source. Right click returns to the slide you came from.</aside>
+				</section>
+
+				<section id="MediaUsed">
+					<h2>Media used</h2>
+					<ol class="reflist">
+						<li data-m="1">[Title, creator (year), where it is from, and the licence or "used for teaching".]</li>
+					</ol>
+					<p class="built-with no-link-icon">Built with <a class="ext" href="https://revealjs.com/"><span class="arj-icon arj-icon-revealjs"></span>Reveal.js</a> and <a class="ext" href="https://github.com/SDevTutors/apocalypse-reveal-js" title="ARJ, Apocalypse Reveal-js"><span class="arj-icon arj-icon-arj"></span>ARJ</a></p>
+					<p>Generative AI: [say what it was used for, or delete this line]. The presenter is responsible for checking the final content and references.</p>
+					<aside class="notes">Pictures, clips and AI use, as the course asks.</aside>
+				</section>
+			</section>
+
+			<!-- Exit: the exit button (top right) comes here when the slides have a tab of their own -->
+			<section id="exit" class="exit-slide">
+				<!-- no-number -->
+				<div class="exit-card"><div class="exit-rings"><img src="src/img/logo/mc-logo-circle.png" alt="" /></div></div>
+				<h2 class="exit-words">That's all, folks!</h2>
+				<p class="exit-note">Thank you</p>
+			</section>
+
+		</div>
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+	<script src="https://sdevtutors.github.io/apocalypse-reveal-js/arj/js/deck-start.js"></script>
+	<script>
+		// Settings only. What each one does is described in the script it belongs to.
+		startDeck({
+			width: 1280, height: 720, margin: 0.06,
+			center: false, // headings stay at the top, so they don't jump between slides
+			hash: true, history: true, progress: true, slideNumber: 'h.v', transition: 'none',
+			mouseWheel: false, scrollActivationWidth: null,
+			plugins: [RevealNotes],
+			stackBarLinks: true, tapZones: true, lock: true, pinTop: true,
+			draw: true, drawToolbar: 'top',
+			linkIcons: { style: 'favicon-before', newTab: true }, // links to other websites open in a new tab
+			deckControls: {
+				contentsColumns: 4, contentsRows: 3, contentsColumnsPortrait: 2, contentsRowsPortrait: 2,
+				contentsCaptions: false, contentsPageCount: false, contentsInFlow: false,
+				numberFormat: 'multilevel', numberHeadings: 'corner', numberHeadingLevels: ['h2'],
+				sidebarSide: 'left',
+				home: '../../', // where Exit goes if the tab can't close
+			},
+			deckScripts: ['link-icons.js', 'deck-controls.js', 'deck.js', 'deck-draw.js', 'deck-search.js', 'deck-zoom.js'],
+		});
+	</script>
+</body>
+
+</html>

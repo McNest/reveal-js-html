@@ -19,6 +19,7 @@ Slide decks by [Mark Crowe](https://sdevtutors.github.io/mark-crowe/), made with
 | [memes.md](docs/memes/memes.md)           | The meme bank as text: every slide in `index.html` comes from this file             |
 | [fyp/index.html](docs/fyp/index.html)     | Final Year Projects: the habits nobody teaches you (was `index.html`)               |
 | [asg2/index.html](docs/asg2/index.html)   | Training Needs Analysis: purpose, benefits, methods and process                     |
+| [template/index.html](docs/template/index.html) | A blank deck to copy (HTML), and [template/markdown.html](docs/template/markdown.html) (Markdown, from [slides.md](docs/template/slides.md)) |
 
 How a deck is laid out (title slide, captions, references, the end slides): [slide-rules.md](slide-rules.md).
 

@@ -1,0 +1,817 @@
+/*********************************************************
+ * Template deck styles (the dark blue and teal theme), loaded after arj/css/arj.css.
+ * Copied from the Final Year Projects deck: delete what a deck does not use (memes, video, icon lists).
+ * Same standard as the ASG2 deck: nothing below 27px, except the
+ * References list and the page number.
+ *********************************************************/
+.reveal .cite,
+.reveal .slide-number,
+.reveal .meme-credit,
+.reveal .title-slide .built-with {
+	font-size: 27px;
+}
+
+/*********************************************************
+ * Footnote markers, Wikipedia style: a small icon, then a raised number.
+ *   <a class="ref" ...><sup>4</sup></a>        reference: link icon, then 4
+ *   <a class="ref media" ...><sup>2</sup></a>  media: picture icon, then 2
+ * The number is text, so it stays at the 27px minimum: beside 34px bullet
+ * text that is about 80%, as on Wikipedia. The small one-colour icon is
+ * what keeps the marker light.
+ *
+ * The icons are SVG in these variables, so they also work when the deck is
+ * opened straight from disk. To use your own, point a variable at a file,
+ * e.g. url("../img/icons/link.svg"); that needs the deck served over http,
+ * as Chrome blocks masks from local files.
+ * Icons: Feather Icons (MIT).
+ *********************************************************/
+:root {
+	--ref-size: 27px;
+	--icon-ref: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E");
+	--icon-media: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='18' height='18' rx='2'/%3E%3Ccircle cx='8.5' cy='8.5' r='1.5'/%3E%3Cpolyline points='21 15 16 10 5 21'/%3E%3C/svg%3E");
+	--icon-external: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'/%3E%3Cpolyline points='15 3 21 3 21 9'/%3E%3Cline x1='10' y1='14' x2='21' y2='3'/%3E%3C/svg%3E");
+	--icon-copy: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='9' width='13' height='13' rx='2'/%3E%3Cpath d='M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1'/%3E%3C/svg%3E");
+	--icon-copied: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+}
+
+.reveal a.ref {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: var(--ref-size);
+	font-weight: bold;
+	line-height: 0;
+	color: var(--navy-soft);
+	text-decoration: none;
+	white-space: nowrap;
+	vertical-align: super;
+}
+
+.reveal a.ref sup {
+	font-size: 1em;
+	vertical-align: baseline;
+	color: inherit;
+}
+
+/* On the navy table header the marker is an off-white, a shade apart from
+ * the white heading text, as the link blue is a shade apart from the text
+ * on a white slide */
+.reveal th a.ref,
+.reveal th a.ref sup {
+	color: #c9d5ea;
+}
+
+.reveal a.ref::before {
+	content: "";
+	display: inline-block;
+	width: 0.8em;
+	height: 0.8em;
+	margin: 0 0.06em 0 0.12em;
+	vertical-align: -0.05em;
+	background: currentColor;
+	-webkit-mask: var(--icon-ref) center / contain no-repeat;
+	mask: var(--icon-ref) center / contain no-repeat;
+}
+
+.reveal a.ref.media::before {
+	-webkit-mask-image: var(--icon-media);
+	mask-image: var(--icon-media);
+}
+
+/* References and Media used: each entry opens another website, so it ends
+ * with an external-link icon */
+.reveal ol.reflist a::after {
+	content: "";
+	display: inline-block;
+	width: 0.75em;
+	height: 0.75em;
+	margin-left: 0.3em;
+	vertical-align: -0.05em;
+	background: var(--navy-soft);
+	-webkit-mask: var(--icon-external) center / contain no-repeat;
+	mask: var(--icon-external) center / contain no-repeat;
+}
+
+/* Copy icon on code boxes, GitHub style: turns into a tick once copied */
+.reveal .copy-button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	padding: 0;
+	border: 2px solid var(--line);
+	border-radius: 8px;
+	background: #fff;
+	color: var(--muted);
+	font-size: 0;
+}
+
+.reveal .copy-button::before {
+	content: "";
+	width: 26px;
+	height: 26px;
+	background: currentColor;
+	-webkit-mask: var(--icon-copy) center / contain no-repeat;
+	mask: var(--icon-copy) center / contain no-repeat;
+}
+
+.reveal .copy-button:hover,
+.reveal .copy-button:focus-visible {
+	border-color: var(--navy);
+	background: #fff;
+	color: var(--navy);
+}
+
+.reveal .copy-button.copied {
+	border-color: var(--good);
+	color: var(--good);
+}
+
+.reveal .copy-button.copied::before {
+	-webkit-mask-image: var(--icon-copied);
+	mask-image: var(--icon-copied);
+}
+
+.reveal table {
+	font-size: 28px;
+}
+
+.reveal th,
+.reveal td {
+	padding: 10px 14px;
+}
+
+/* Case example box: gold edge, used on the case slides */
+.reveal .case {
+	margin-top: 0.8em;
+	padding: 18px 24px;
+	border-left: 10px solid var(--gold);
+	background: #fff;
+	font-size: 30px;
+}
+
+.reveal .case strong {
+	color: var(--navy-soft);
+}
+
+/* Reference slide: Harvard list with a hanging indent */
+.reveal .refs p {
+	font-size: 27px;
+	line-height: 1.25;
+	margin: 0 0 0.5em;
+	padding-left: 1.5em;
+	text-indent: -1.5em;
+}
+
+.reveal .refs .end {
+	margin-top: 0.9em;
+	padding-top: 0.5em;
+	border-top: 4px solid var(--gold);
+	color: var(--muted);
+}
+
+/* Headings stay in one place: the deck runs with center: false, so every
+ * slide starts at the top and the title no longer jumps between slides.
+ * The title and questions slides are pushed down to sit in the middle. */
+.reveal .slides section {
+	padding-top: 28px;
+}
+
+.reveal .slides > section.stack {
+	padding: 0;
+}
+
+/* Title slide: ARJ's layout (arj/css/arj.css, .arj-title), the module
+ * line centred under the subtitle, and the footer at the 27px minimum */
+.reveal .title-slide .kicker {
+	display: block;
+	margin-top: 0.8em;
+	padding-top: 0;
+	border-top: 0;
+	text-align: center;
+}
+
+.reveal .arj-title .slide-footer {
+	font-size: 27px;
+}
+
+/* "Built with reveal.js": same line on the first and last slide */
+.reveal .built-with {
+	margin-top: 1.2em;
+	font-size: 27px;
+	color: var(--muted);
+}
+
+.reveal .built-with img {
+	height: 1.3em;
+	margin: 0 0.15em;
+	vertical-align: middle;
+}
+
+.reveal .big-emoji {
+	margin: 0.3em 0;
+	font-family: var(--emoji);
+	font-size: 140px;
+	line-height: 1;
+}
+
+/* Copy box: an email or text people can copy from the slide */
+.reveal pre.copy-box {
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0;
+	padding: 18px 24px;
+	box-shadow: none;
+	background: #fff;
+	border: 2px solid var(--line);
+	border-left: 10px solid var(--gold);
+	border-radius: 6px;
+	font-size: 27px;
+	line-height: 1.3;
+	white-space: pre-wrap;
+}
+
+.reveal pre.copy-box code {
+	max-height: none;
+	padding: 0;
+	background: none;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: inherit;
+	white-space: pre-wrap;
+}
+
+/* Small memes beside slide content, with clear space from tables and text */
+.reveal .split.with-meme {
+	grid-template-columns: 1fr 400px;
+	gap: 64px;
+	align-items: start;
+}
+
+.reveal .brain.small {
+	margin-top: 1em;
+}
+
+/* Meme caption, centred under the meme, with its 🖼️ link */
+.reveal .meme-credit {
+	max-width: 400px;
+	margin: 0.35em auto 0;
+	line-height: 1.25;
+	color: var(--ink);
+}
+
+.reveal .brain + .meme-credit {
+	max-width: none;
+}
+
+/* References and Media used: numbered lists, each entry a link to its source */
+.reveal ol.reflist {
+	margin: 0;
+	padding-left: 1.6em;
+	font-size: 27px;
+	line-height: 1.25;
+}
+
+.reveal ol.reflist li {
+	margin-bottom: 0.55em;
+	padding-left: 0.2em;
+}
+
+.reveal ol.reflist a {
+	color: var(--ink);
+	text-decoration: none;
+}
+
+.reveal ol.reflist a:hover,
+.reveal ol.reflist a:focus-visible {
+	color: var(--navy-soft);
+	text-decoration: underline;
+}
+
+/* Meme caption: a figure label at the front, "picture 2 - caption".
+ * Not raised, the same size as the caption, with a smaller icon. */
+.reveal .meme-credit a.ref.media {
+	font-size: inherit;
+	line-height: inherit;
+	vertical-align: baseline;
+}
+
+.reveal .meme-credit a.ref.media::before {
+	width: 0.75em;
+	height: 0.75em;
+	margin: 0 0.1em 0 0;
+}
+
+/* The name and mail icon (a.person, a.mail-link) are styled in arj/css/arj.css */
+
+.reveal .contact {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	margin: 0.3em 0;
+	font-size: 34px;
+}
+
+.reveal .contact::before {
+	content: "";
+	flex: none;
+	width: 1.1em;
+	height: 1.1em;
+	background: var(--navy-soft);
+	-webkit-mask: var(--icon-card) center / contain no-repeat;
+	mask: var(--icon-card) center / contain no-repeat;
+}
+
+.reveal .contact.mail::before {
+	-webkit-mask-image: var(--icon-mail);
+	mask-image: var(--icon-mail);
+}
+
+.reveal .contact.mail a {
+	color: var(--ink);
+}
+
+/* About slide adapted from the author's local AWS deck: portrait and qualifications left,
+   labelled language chips with their icons right. Keep the TNA yellow theme. */
+.reveal #AboutAuthor .about-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0 40px;
+	align-items: start;
+}
+
+.reveal #AboutAuthor .author-name {
+	margin: 4px 0 10px;
+	font-size: 44px;
+	font-weight: 700;
+}
+
+.reveal #AboutAuthor .author-name a {
+	display: inline-flex;
+	align-items: center;
+	gap: 14px;
+	color: var(--navy);
+	text-decoration: none;
+}
+
+.reveal #AboutAuthor .author-name img.inline-logo {
+	width: 66px;
+	height: 66px;
+	border-radius: 50%;
+}
+
+.reveal #AboutAuthor .author-role {
+	margin: 0 0 16px;
+	color: var(--gold);
+	font-weight: 700;
+}
+
+.reveal #AboutAuthor h3.about-head {
+	margin: 12px 0 8px;
+	color: var(--gold);
+	font-size: 30px;
+	text-transform: none;
+}
+
+.reveal #AboutAuthor ul.quals {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.reveal #AboutAuthor ul.quals li {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 8px 0;
+	font-size: 27px;
+}
+
+.reveal #AboutAuthor ul.quals li::before {
+	content: "";
+	width: 30px;
+	height: 30px;
+	flex: none;
+	background: var(--icon) center / contain no-repeat;
+}
+
+.reveal #AboutAuthor .qual-msc { --icon: url("../img/icons/school.svg"); }
+.reveal #AboutAuthor .qual-bsc { --icon: url("../img/icons/certificate-outline.svg"); }
+.reveal #AboutAuthor .qual-trainer { --icon: url("../img/icons/certificate-outline.svg"); }
+
+.reveal #AboutAuthor ul.stack {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.reveal #AboutAuthor ul.stack li {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 6px 12px 6px 9px;
+	border: 1px solid var(--line);
+	border-radius: 6px;
+	background: #fff;
+	color: var(--ink);
+	font-size: 24px;
+	line-height: 1.2;
+}
+
+.reveal #AboutAuthor ul.stack li::before { display: none; }
+
+.reveal #AboutAuthor .stack-icon {
+	width: 26px;
+	height: 26px;
+	flex: none;
+	object-fit: contain;
+}
+
+/* Page number: small, in the bottom right corner (the heading number is off) */
+.reveal .slide-number {
+	left: auto;
+	right: 130px;
+	bottom: 18px;
+	background: none;
+	font-size: 20px;
+	color: var(--muted);
+}
+
+/* More room between the top of the slide and the heading */
+.reveal .slides section {
+	padding-top: 52px;
+}
+
+.reveal .slides > section.stack {
+	padding: 0;
+}
+
+/* References and Media used: leave the same room, not pixel zero */
+.reveal section#References,
+.reveal section#MediaUsed {
+	padding-top: 52px;
+}
+
+/* References: two columns so all 13 fit on the slide */
+.reveal section#References ol.reflist {
+	columns: 2;
+	column-gap: 36px;
+	font-size: 21px;
+	line-height: 1.25;
+}
+
+.reveal section#References ol.reflist li {
+	break-inside: avoid;
+	margin-bottom: 0.45em;
+}
+
+/* Film clip slide: the video as wide as the slide allows, caption under it */
+.reveal figure.video {
+	margin: 0;
+	text-align: center;
+}
+
+.reveal figure.video video {
+	display: block;
+	margin: 0 auto;
+	width: auto;
+	max-width: 100%;
+	max-height: 440px;
+	border: 2px solid var(--line);
+	border-radius: 6px;
+	background: #000;
+}
+
+.reveal figure.video + .meme-credit {
+	max-width: none;
+}
+
+/* References, second slide: laid out like the first */
+.reveal section#References2 {
+	padding-top: 52px;
+}
+
+.reveal section#References2 ol.reflist {
+	columns: 2;
+	column-gap: 36px;
+	font-size: 21px;
+	line-height: 1.25;
+}
+
+.reveal section#References2 ol.reflist li {
+	break-inside: avoid;
+	margin-bottom: 0.45em;
+}
+
+/*********************************************************
+ * Dark theme: the black-blue and teal of the AWS deck (Cloud Scalability
+ * and Resilience). ARJ's light variables are swapped, as in that deck.
+ *********************************************************/
+:root {
+	--paper: #101d31;
+	--ink: #eef4fb;
+	--navy: #eef4fb;
+	--navy-soft: #8de6e0;
+	--muted: #b6c6d9;
+	--line: #445872;
+	--gold: #67d8d0;
+	--accent: #67d8d0;
+}
+
+html, body, .reveal-viewport { background: var(--paper); color: var(--ink); }
+.reveal h1, .reveal h2, .reveal h3 { color: var(--ink); }
+.reveal a { color: var(--accent); }
+.reveal table { background: transparent; color: var(--ink); }
+.reveal table th, .reveal table td { border-color: var(--line); }
+.reveal th { background: #20364f; color: var(--accent); }
+.reveal th a.ref, .reveal th a.ref sup { color: var(--accent); }
+.reveal blockquote, .reveal pre, .reveal code { background: #15263d; color: var(--ink); }
+.reveal .controls { color: var(--accent); }
+.reveal .case, .reveal .refs .end { background: #15263d; }
+.reveal pre.copy-box, .reveal .copy-button { background: #15263d; }
+.reveal #AboutAuthor ul.stack li { background: #15263d; }
+.reveal ol.reflist a { color: var(--ink); }
+.reveal ol.reflist a:hover, .reveal ol.reflist a:focus-visible { color: var(--accent); }
+.deck-search-box, .deck-sidebar { background: #15263d; color: var(--ink); border-color: var(--line); }
+.deck-search-box input { background: #101d31; color: var(--ink); border-color: var(--line); }
+.deck-sidebar-link.current, .deck-sidebar-link:hover { background: #25415f; color: var(--ink); }
+
+/* References: the line a marker jumped to, and the way back */
+.reveal .entry-target { background: #20364f; outline-color: var(--accent); }
+.reveal .ref-back { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+
+/* Hover tips: dark box, light text (ARJ draws them in --navy, which is light here) */
+#ref-tip { background: #15263d; color: #eef4fb; border-left-color: #67d8d0; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5); }
+#ref-tip .tip-host { font-size: 0.45em; opacity: 0.85; }
+#ref-tip .tip-code { font-weight: bold; letter-spacing: 0.04em; color: #67d8d0; }
+
+.reveal .icon-tinyurl { background-image: url("../img/favicons/tinyurl.png"); }
+
+/* GitHub's mark is black: draw it light on the dark slides (not file icons for links into a repository) */
+.reveal .arj-icon-github,
+.reveal a[href^="https://github.com/"]:not([href*="/blob/"]):not([href*="/tree/"])::before { filter: invert(1); }
+.reveal .exit-slide button[data-deck-exit],
+.reveal .exit-slide button[data-deck-exit] * { color: var(--paper); }
+
+/* Panels are dark cards; memes stay light (their captions are dark on white, as the templates are) */
+.reveal .panel { background: #15263d; border-color: var(--accent); }
+.reveal .panel, .reveal .panel h3, .reveal .panel p, .reveal .panel strong { color: var(--ink); }
+.reveal .panel h3 { color: var(--accent); }
+.reveal .meme { --ink: #1b2432; --navy: #1b2432; color: #1b2432; }
+
+/* Title slide: the film quote, centred under the name and date */
+.reveal .arj-title .title-quote {
+	margin: 0.9em 0 0;
+	font-size: 27px;
+	line-height: 1.3;
+	text-align: center;
+	color: var(--ink);
+}
+
+.reveal .arj-title .title-quote cite {
+	display: block;
+	margin-top: 0.15em;
+	font-style: normal;
+	color: var(--muted);
+}
+
+.reveal .arj-title .title-quote cite i { font-style: italic; }
+
+/* Keyboard keys: dark keys with light text on the dark theme (ARJ's are white, and the text is light here) */
+.reveal kbd {
+	background: #20364f;
+	color: var(--ink);
+	border-color: var(--accent);
+}
+
+/* Qualifications: the icon is a bullet, in line with the first line of its text, with a gap before the
+   first letter. ARJ draws list bullets with !important, so these do too (as in the AWS deck). */
+.reveal #AboutAuthor ul.quals li {
+	display: flex !important;
+	align-items: flex-start;
+	gap: 16px;
+	padding-left: 0 !important;
+}
+
+.reveal #AboutAuthor ul.quals li::before {
+	position: static !important;
+	transform: none !important;
+	flex: none;
+	width: 30px !important;
+	height: 30px !important;
+	margin: 4px 0 0 !important;
+	border-radius: 0 !important;
+}
+
+/* A bit about me: the name and logo centred; the role, qualifications and AI on the left; languages,
+   frameworks and tools on the right, the first of them level with the role. */
+.reveal #AboutAuthor .author-name {
+	margin: 0 0 6px;
+	text-align: center;
+}
+
+.reveal #AboutAuthor .about-grid {
+	grid-template-columns: 5fr 6fr;
+	gap: 0 36px;
+}
+
+.reveal #AboutAuthor .about-stack h3.about-head:first-child {
+	margin-top: 0;
+}
+
+.reveal #AboutAuthor h3.about-head {
+	margin: 10px 0 6px;
+	font-size: 27px;
+}
+
+.reveal #AboutAuthor .about-me .author-role {
+	margin: 0 0 8px;
+	font-size: 27px;
+}
+
+.reveal #AboutAuthor ul.stack {
+	gap: 8px;
+}
+
+.reveal #AboutAuthor ul.stack li {
+	font-size: 22px;
+	padding: 4px 11px 4px 8px;
+}
+
+.reveal #AboutAuthor .stack-icon.invert { filter: invert(1); }
+
+.reveal #AboutAuthor .stack-emoji {
+	font-family: var(--emoji);
+	font-size: 22px;
+	line-height: 1;
+}
+
+/*********************************************************
+ * Site icons, the number circle, icon lists, and the way back
+ *********************************************************/
+/* One-colour site marks are black: draw them light on the dark slides (not on the references list,
+   where the number and link icon are shown by the marker, nor the favicons that have their own colour) */
+.reveal a:is([href*="github.com"], [href*="zotero.org"], [href*="obsproject.com"], [href*="markdownguide.org"],
+	[href*="stackoverflow.com"], [href*="gitlab.com"], [href*="dev.azure.com"], [href*="code.visualstudio.com"],
+	[href*="wikipedia.org"], [href*="backblaze.com"], [href*="makeareadme.com"]):not([href*="/blob/"]):not([href*="/tree/"])::before {
+	filter: invert(1);
+}
+
+/* Heading number: a circle, top left, in the deck's colours */
+.reveal .heading-number.corner {
+	top: 4px;
+	left: 4px;
+	min-width: 60px;
+	height: 60px;
+	border: 4px solid var(--accent);
+	border-radius: 30px;
+	background: #15263d;
+	color: var(--ink);
+	font-size: 28px;
+}
+
+/* Icon lists: a teal icon in front of each item, level with its first line */
+.reveal ul.icon-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.reveal ul.icon-list li {
+	position: relative;
+	display: block !important;
+	padding-left: 62px !important;
+	margin: 0 0 16px;
+}
+
+.reveal ul.icon-list li::before {
+	content: "";
+	position: absolute !important;
+	left: 0 !important;
+	top: 0 !important;
+	transform: none !important;
+	width: 40px !important;
+	height: 40px !important;
+	margin: 0 !important;
+	border-radius: 0 !important;
+	background: var(--ic) center / contain no-repeat !important;
+}
+
+.reveal .ic-file-md { --ic: url("../img/icons/file-md.svg"); }
+.reveal .ic-shield-refresh { --ic: url("../img/icons/shield-refresh.svg"); }
+.reveal .ic-laptop { --ic: url("../img/icons/laptop.svg"); }
+.reveal .ic-server-remove { --ic: url("../img/icons/server-remove.svg"); }
+.reveal .ic-application { --ic: url("../img/icons/application-brackets-outline.svg"); }
+
+/* The way back after a jump to another slide (a link, the contents, a typed number) */
+.reveal .jump-back {
+	position: fixed;
+	right: 130px;
+	bottom: 56px;
+	z-index: 30;
+	padding: 6px 14px;
+	border: 2px solid var(--accent);
+	border-radius: 6px;
+	background: var(--accent);
+	color: var(--paper);
+	font: 700 20px/1.2 Arial, Helvetica, sans-serif;
+	cursor: pointer;
+}
+
+/* With the number in a circle at the left, the title stays centred */
+.reveal .slides section > h2 { text-align: center; }
+
+/* Picture-only slides (the memes): a blank heading keeps the number circle and leaves clear space above the picture */
+.reveal h2.blank-heading { margin-bottom: 8px; }
+
+/* In the PDF the heading sits higher, and the number circle used to touch the short bar under it
+   (slides 1 and 2): a smaller circle, raised, leaves a gap */
+@media print {
+	.reveal .heading-number.corner {
+		top: -8px;
+		min-width: 52px;
+		height: 52px;
+		border-radius: 26px;
+		font-size: 26px;
+	}
+}
+
+/* Questions: the big emoji at the left of the body, the contact lines beside it */
+.reveal .questions-body {
+	display: flex;
+	align-items: center;
+	gap: 48px;
+	margin-top: 24px;
+}
+
+.reveal .questions-body .big-emoji {
+	flex: none;
+	margin: 0;
+}
+
+.reveal .questions-contact { flex: 1; }
+
+/* Qualifications and Languages start level */
+.reveal #AboutAuthor .about-me h3.about-head:first-child { margin-top: 0; }
+
+/* Picture-only slides and small memes */
+.reveal .first-split { align-items: center; }
+.reveal .small-meme { text-align: center; }
+.reveal .small-meme .meme { margin: 0 auto; }
+.reveal .small-meme .meme-credit { margin-top: 4px; }
+
+.reveal figure.docker-meme { margin: 0 auto; text-align: center; }
+.reveal figure.docker-meme img { height: 440px; width: auto; max-width: none; margin: 0 auto; }
+
+/* Film quotes on content slides */
+.reveal .slide-quote {
+	margin: 0.8em 0 0;
+	padding-left: 18px;
+	border-left: 4px solid var(--accent);
+	font-size: 24px;
+	line-height: 1.3;
+	font-style: italic;
+	color: var(--ink);
+}
+.reveal .slide-quote cite { display: block; margin-top: 0.15em; font-style: normal; font-size: 0.85em; color: var(--muted); }
+.reveal .slide-quote cite i { font-style: italic; }
+
+/* Scope slide: a compact brain strip */
+.reveal #Scope .brain.small { margin-top: 12px; grid-template-columns: repeat(4, 200px); }
+.reveal #Scope .brain.small .pic { height: 64px; background-size: 405px 568px; }
+.reveal #Scope .brain.small .b1 .pic { background-position: -203px -31px; }
+.reveal #Scope .brain.small .b2 .pic { background-position: -203px -176px; }
+.reveal #Scope .brain.small .b3 .pic { background-position: -203px -313px; }
+.reveal #Scope .brain.small .b4 .pic { background-position: -203px -455px; }
+.reveal #Scope .brain.small .text { padding: 4px 8px; font-size: 20px; }
+.reveal #Scope .meme-credit { margin-top: 6px; font-size: 22px; }
+.reveal figure.docker-meme { width: fit-content; background: #fff; }
+
+/* Title slide: room above the title and below its bar (the PDF showed it too close to the top and to the bar) */
+.reveal .slides .arj-title { padding-top: 24px; }
+.reveal .arj-title h1 { margin-top: 0; padding-bottom: 26px; margin-bottom: 26px; }
+@media print {
+	html.print-pdf .reveal .slides .pdf-page > section.arj-title { padding-top: 30px; }
+}
+@media print {
+	html.print-pdf .reveal .arj-title h1 { margin-top: 22px; }
+}
+
+/* Works on my machine, beside the list */
+.reveal .still-split { align-items: start; }
+.reveal .still-split figure.docker-meme img { height: 400px; }
+
+/* Exit: a Looney Tunes-style end card (as in the AWS deck): rings, the logo in the middle, the words in a script font */
+.reveal .exit-slide h2{border:0;background:none!important;box-shadow:none;text-decoration:none}
+.reveal .exit-slide h2::after,.reveal .exit-slide h2::before{content:none!important}
+.reveal .exit-card{display:flex;flex-direction:column;align-items:center;margin-top:10px}
+.reveal .exit-rings{width:300px;height:300px;border-radius:50%;display:grid;place-items:center;
+  background:repeating-radial-gradient(circle at center,#c1121f 0 13px,#f4a261 13px 18px,#c1121f 18px 31px,#101d31 31px 34px);
+  box-shadow:0 0 0 6px #101d31,0 0 0 10px #f4a261}
+.reveal .exit-rings img{width:118px;height:118px;border-radius:50%;background:#fff;padding:6px;margin:0;box-shadow:0 0 0 6px #101d31}
+.reveal .exit-slide h2.exit-words{font-family:"Lobster",cursive;font-weight:400;font-size:84px;letter-spacing:0;margin:18px 0 6px;color:#fff;
+  text-shadow:3px 3px 0 #c1121f}
+html.print-pdf .reveal .exit-slide h2.exit-words{margin-top:18px!important}
+html.print-pdf .reveal .slides section.exit-slide{flex-direction:column!important;align-items:center!important;justify-content:center!important}
